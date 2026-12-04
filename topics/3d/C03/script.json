@@ -1,0 +1,54 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Why Netflix almost never buffers",
+ "lines": [
+  {
+   "text": "Nine PM, and millions press play at once. So why doesn't Netflix buffer?",
+   "caps": "*9 PM, | millions press *play at once. | So why doesn't it *buffer?"
+  },
+  {
+   "text": "Because the video isn't crossing the world. It comes from a server inside your own internet provider.",
+   "caps": "Because the video | isn't crossing the *world. | It comes from a server | inside your *internet provider."
+  },
+  {
+   "text": "It's called Open Connect, Netflix's own delivery network, in close to a thousand locations.",
+   "caps": "It's called *Open Connect, | Netflix's own delivery *network, | in close to a *thousand locations."
+  },
+  {
+   "text": "Netflix gives these boxes free to providers that qualify. The provider adds space and power.",
+   "caps": "It gives these boxes *free | to providers that *qualify. | They add *space and power."
+  },
+  {
+   "text": "At night, when the network is quiet, it copies the popular shows onto your local box.",
+   "caps": "At *night, | when the network is *quiet, | it copies the *popular shows | onto your local *box."
+  },
+  {
+   "text": "So when you press play, the video takes a short hop.",
+   "caps": "So when you press *play, | the video takes | a *short hop."
+  },
+  {
+   "text": "The catch: a box only holds what was copied to it, so Netflix has to predict what you'll want.",
+   "caps": "The *catch: | a box only holds | what was *copied to it, | so it has to *predict | what you'll want."
+  },
+  {
+   "text": "Predict well, and almost everything plays from next door.",
+   "caps": "Predict well, | and almost *everything plays | from *next door."
+  },
+  {
+   "text": "It isn't magic internet. Netflix just moved in next door.",
+   "caps": "It isn't *magic internet. | Netflix just moved in | next *door."
+  }
+ ],
+ "sources": [
+  "Netflix, 'How Netflix works with ISPs around the globe to deliver a great viewing experience' (https://about.netflix.com/en/news/how-netflix-works-with-isps-around-the-globe-to-deliver-a-great-viewing-experience, fetched 2026-12-04): Open Connect is 'our globally distributed CDN'; 'We now have Open Connect Appliances in close to 1,000 separate locations around the world'; 'most of our members are getting their Netflix audio and video bits from a server' inside or directly connected to their ISP's network; popularity models 'make sure the right file is on the right server at the right time'; files copied 'during off-peak hours'; 'almost all Netflix content is served from the local OCAs rather than upstream from the internet'.",
+  "Netflix Open Connect, Appliances (https://openconnect.netflix.com/en/appliances/, fetched 2026-12-04): OCAs 'are provided free of charge to qualifying partners'. Open Connect Overview PDF (https://openconnect.netflix.com/Open-Connect-Overview.pdf): 'We provide the server hardware and the ISPs provide power, space, and connectivity.'",
+  "'9 PM' and 'millions' illustrate peak evening viewing; the counter on screen is labelled as an example. 'Predict' summarises Netflix's popularity models."
+ ]
+}

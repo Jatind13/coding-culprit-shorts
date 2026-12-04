@@ -88,7 +88,7 @@ export function dbStack({ disks = 4, r = 0.62, dh = 0.26, accent = 'coral' } = {
 
 export function glassBox({ s = 1, accent = 'violet' } = {}) {
   const group = new THREE.Group();
-  const mat = new THREE.MeshStandardMaterial({ color: col(accent).multiplyScalar(0.25), transparent: true, opacity: 0.22, roughness: 0.1, metalness: 0.2, depthWrite: false });
+  const mat = new THREE.MeshStandardMaterial({ color: col(accent).multiplyScalar(0.25), transparent: true, opacity: 0.22, roughness: 0.45, metalness: 0.1, depthWrite: false });
   const box = new THREE.Mesh(new RoundedBoxGeometry(s, s, s, 3, s * 0.06), mat); group.add(box);
   const edges = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(s * 0.995, s * 0.995, s * 0.995)), new THREE.LineBasicMaterial({ color: col(accent).multiplyScalar(1.6), toneMapped: false, transparent: true }));
   group.add(edges);
