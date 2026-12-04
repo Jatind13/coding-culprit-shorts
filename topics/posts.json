@@ -494,5 +494,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C07": {
+    "title": "How Shazam knows the song in seconds 🎵 #shorts",
+    "summary": "Shazam never compares sound waves. It turns a few seconds of audio into a spectrogram, keeps only the loudest peaks (a star map), pairs them into hashes, and looks them up. The catch: many songs share hashes by chance, so the real match is where they line up at the same time offset.",
+    "tags": [
+      "shazam",
+      "algorithms",
+      "hashing",
+      "audio",
+      "computerscience",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

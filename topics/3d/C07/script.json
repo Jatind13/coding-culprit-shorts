@@ -1,0 +1,54 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How Shazam knows the song in seconds",
+ "lines": [
+  {
+   "text": "A song plays in a noisy café. A few seconds later, your phone knows its name. How?",
+   "caps": "A song plays | in a *noisy café. | Seconds later, | your phone knows its *name. | *How?"
+  },
+  {
+   "text": "Shazam doesn't compare sound waves. It turns the clip into a map of time and pitch, called a spectrogram.",
+   "caps": "It doesn't compare | sound *waves. | It makes a map | of time and *pitch: | a *spectrogram."
+  },
+  {
+   "text": "Then it keeps only the loudest peaks, because peaks survive the noise. What's left looks like a star map.",
+   "caps": "It keeps only | the loudest *peaks, | because peaks | survive the *noise. | A *star map."
+  },
+  {
+   "text": "Next, it pairs nearby peaks. Two pitches and the time between them become one short code, a hash.",
+   "caps": "It *pairs nearby peaks. | Two pitches | and the gap between | become one *hash."
+  },
+  {
+   "text": "Every song in the catalogue was turned into hashes the same way, ahead of time.",
+   "caps": "Every song in the *catalogue | was hashed the same way, | ahead of *time."
+  },
+  {
+   "text": "So your clip's hashes get looked up, and songs that share them become candidates.",
+   "caps": "Your hashes get *looked up, | and songs that share them | become *candidates."
+  },
+  {
+   "text": "The catch: plenty of songs share a few hashes just by chance.",
+   "caps": "The *catch: | plenty of songs | share a few hashes | by *chance."
+  },
+  {
+   "text": "The real match is the song where the hashes line up at the same time offset, all in a row.",
+   "caps": "The *real match | is where they line up | at the same *time offset, | all in a *row."
+  },
+  {
+   "text": "Shazam never listened to your song. It matched its star map.",
+   "caps": "It never *listened | to your song. | It matched its *star map."
+  }
+ ],
+ "sources": [
+  "Avery Li-Chun Wang, 'An Industrial-Strength Audio Search Algorithm', ISMIR 2003 (copy at https://www.princeton.edu/~cuff/ele201/files/Wang03-shazam.pdf; text at https://homes.luddy.indiana.edu/donbyrd/INFO590Spring06/Wang-ISMIR03IndStrength-Txt.pdf): 'We settled on spectrogram peaks, due to their robustness in the presence of noise'; peaks reduce 'an audio file down to a relatively sparse set of time-frequency pairs'; 'We term the sparse coordinate lists constellation maps'; 'Hashes are formed from the constellation map'; search: each sample hash is looked up in the database and matching files satisfy tk' = tk + offset; sliding a few-seconds sample's constellation over a song's, 'a significant number of points will coincide when the proper time offset' is found; deployed on 'a database of over a million tracks'.",
+  "Dan Ellis, audio fingerprinting notes (https://www.ee.columbia.edu/~dpwe/LabROSA/matlab/fingerprint/): peaks are 'formed into pairs, parameterized by the frequencies of the peaks and the time inbetween them' to make landmark hashes.",
+  "Stated plainly: this is the published 2003 algorithm; today's Shazam service may differ in details. 'Chance matches' is the reason the paper scores by time-offset alignment. On-screen hash values are examples."
+ ]
+}
