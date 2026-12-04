@@ -508,5 +508,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C08": {
+    "title": "502 vs 504: what's actually different 🚦 #shorts",
+    "summary": "Both errors come from the gateway in front of your app (a proxy, load balancer or CDN). 502: the server behind it sent back an invalid answer. 504: nothing came back in time. Either way, the real problem is usually behind the gateway.",
+    "tags": [
+      "http",
+      "webdevelopment",
+      "backend",
+      "devops",
+      "nginx",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

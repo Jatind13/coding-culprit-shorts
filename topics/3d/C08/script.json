@@ -1,0 +1,55 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "502 vs 504: what's actually different",
+ "lines": [
+  {
+   "text": "Five oh two and five oh four. Both blame the gateway. So what's actually different?",
+   "caps": "*502 | and *504. | Both blame the *gateway. | So what's *different?"
+  },
+  {
+   "text": "Your request rarely hits your app directly. It first goes through a middleman, like a load balancer.",
+   "caps": "Your request rarely | hits your app *directly. | It goes through | a *middleman first."
+  },
+  {
+   "text": "That middleman is the gateway. It forwards your request to the server behind it, upstream.",
+   "caps": "That middleman | is the *gateway. | It forwards your request | *upstream."
+  },
+  {
+   "text": "Five oh two means the gateway got an answer back, but the answer was invalid.",
+   "caps": "*502: | the gateway got | an *answer, | but it was *invalid."
+  },
+  {
+   "text": "Like a reply that got cut off halfway, or something that isn't proper HTTP at all.",
+   "caps": "Like a reply | cut off *halfway, | or something | that isn't *HTTP."
+  },
+  {
+   "text": "Five oh four means the gateway waited, and nothing came back in time.",
+   "caps": "*504: | the gateway *waited, | and nothing came back | in *time."
+  },
+  {
+   "text": "The catch: both errors come from the middleman, but the real problem is usually the server behind it.",
+   "caps": "The *catch: | the middleman *reports it, | but the problem | is usually *behind it."
+  },
+  {
+   "text": "So for a five oh two, check what your app sent back. For a five oh four, check what's slow.",
+   "caps": "For *502, | check what your app | *sent back. | For *504, | check what's *slow."
+  },
+  {
+   "text": "Five oh two is a bad answer. Five oh four is no answer. Either way, look behind the gateway.",
+   "caps": "502: a *bad answer. | 504: *no answer. | Look *behind | the gateway."
+  }
+ ],
+ "sources": [
+  "MDN, 502 Bad Gateway (https://developer.mozilla.org/docs/Web/HTTP/Status/502): 'a server was acting as a gateway or proxy and that it received an invalid response from the upstream server'; 'If the proxy or gateway did not receive any HTTP response from the origin, it instead sends a 504 Gateway Timeout'.",
+  "MDN, 504 Gateway Timeout (https://developer.mozilla.org/docs/Web/HTTP/Reference/Status/504): 'the server, while acting as a gateway or proxy, did not get a response in time from the upstream server'; fixing 'likely requires investigation and debugging by server administrators'.",
+  "http.dev 502 (https://http.dev/502): 'A slow backend triggers a 502 when the connection closes mid-response.' Connecticut portal (https://portal.ct.gov/sitecore-center/knowledge-base/articles/training/what-is-a-504-error): 502 'is common with load balancers, CDNs ... or when one part of the website's backend fails'; 504: 'the backend took too long or never answered, so the middleman gave up'.",
+  "Advice lines (check what the app sent back / what made it slow) are a plain reading of the definitions above, not a full troubleshooting guide."
+ ]
+}
