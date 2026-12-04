@@ -578,5 +578,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C13": {
+    "title": "The most used database is already in your pocket 📱 #shorts",
+    "summary": "It's SQLite, in every Android phone, every iPhone and every major browser. There's no server: it's a small library inside your app that writes one ordinary file. The catch: only one writer at a time, so it's perfect on a device and a poor fit for a busy shared backend.",
+    "tags": [
+      "sqlite",
+      "database",
+      "sql",
+      "backend",
+      "mobiledev",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

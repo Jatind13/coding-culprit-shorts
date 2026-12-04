@@ -1,0 +1,55 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "The most used database is in your pocket",
+ "lines": [
+  {
+   "text": "The most used database in the world isn't Postgres or MySQL. It's already in your pocket.",
+   "caps": "The most used database | isn't *Postgres | or *MySQL. | It's in your *pocket."
+  },
+  {
+   "text": "It's SQLite. It's in every Android phone, every iPhone, and every major browser.",
+   "caps": "It's *SQLite. | Every *Android, | every *iPhone, | every major *browser."
+  },
+  {
+   "text": "Most databases are a server. Your app sends queries over a network, and the server answers.",
+   "caps": "Most databases | are a *server. | Your app sends queries | over a *network."
+  },
+  {
+   "text": "SQLite has no server. It's a small library inside your app, writing to a file directly.",
+   "caps": "SQLite has *no server. | It's a *library | inside your app, | writing a *file directly."
+  },
+  {
+   "text": "The whole database, every table and every index, is one ordinary file.",
+   "caps": "The *whole database | is *one ordinary file."
+  },
+  {
+   "text": "That's why apps love it. No setup, no network, and the data travels with the app.",
+   "caps": "*No setup, | *no network, | and the data | *travels with the app."
+  },
+  {
+   "text": "The catch: only one writer at a time. When many users write at once, they wait in line.",
+   "caps": "The *catch: | only *one writer | at a time. | The rest *wait."
+  },
+  {
+   "text": "So it's perfect inside one device, and a poor fit for a busy shared backend.",
+   "caps": "*Perfect | inside one device. | A poor fit | for a *busy backend."
+  },
+  {
+   "text": "Its makers estimate over a trillion SQLite databases in use. You're holding hundreds.",
+   "caps": "Over a *trillion | SQLite databases. | You're probably | holding *hundreds."
+  }
+ ],
+ "sources": [
+  "SQLite, 'Most Widely Deployed and Used Database Engine' (https://sqlite.org/mostdeployed.html): 'SQLite is likely used more than all other database engines combined'; found in 'Every Android device', 'Every iPhone and iOS device', 'Every Firefox, Chrome, and Safari web browser'; 'more than 4.0 billion (4.0e9) smartphones in active use, each holding hundreds of SQLite database files, it seems likely that there are over one trillion (1e12) SQLite databases in active use.'",
+  "SQLite, About (https://www2.sqlite.org/about.html): 'an in-process library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.' SQLite, Distinctive features (https://sqlite.org/different.html): 'An SQLite database is a single ordinary disk file'. DBDB.io (https://dbdb.io/db/sqlite): 'Each database is stored entirely in a single native file.'",
+  "Concurrency: KodeKloud notes (https://notes.kodekloud.com/docs/DevOps-Interview-Questions-and-Answers-Scenario-Based-Prep/Databases/SQLite-The-Database-on-Every-Phone/page.md): 'only one write transaction can modify a given SQLite database file at a time'; even with WAL 'there still remains only one writer at a time'. MotherDuck glossary (https://motherduck.com/glossary/sqlite/): 'only one write operation can occur at a time.'",
+  "'Every major browser' = Firefox, Chrome and Safari as listed by sqlite.org. 'Poor fit for a busy shared backend' is a plain reading of the single-writer limit."
+ ]
+}
