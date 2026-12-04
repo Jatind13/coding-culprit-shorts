@@ -1,0 +1,51 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Why Uber splits cities into hexagons",
+ "lines": [
+  {
+   "text": "Uber splits every city into hexagons. Not squares, not circles. So why hexagons?",
+   "caps": "Uber splits every city | into *hexagons. | Not *squares. | So why *hexagons?"
+  },
+  {
+   "text": "First, Uber needs buckets. Riders and drivers are counted per cell, and surge pricing comes from that.",
+   "caps": "It needs *buckets. | Riders and drivers | are counted *per cell. | That drives *surge pricing."
+  },
+  {
+   "text": "With squares, a neighbour can share your side or only your corner, so neighbours sit at two different distances.",
+   "caps": "With *squares, | a neighbour shares a *side | or just a *corner: | *two distances."
+  },
+  {
+   "text": "A hexagon has six neighbours, and every single one is the same distance away.",
+   "caps": "A hexagon has | *six neighbours, | all the *same distance away."
+  },
+  {
+   "text": "Add a ring of neighbours, then another, and you get a rough circle around a rider.",
+   "caps": "Add a *ring, | then *another, | and you get | a rough *circle."
+  },
+  {
+   "text": "The catch: a sphere can't be covered with only hexagons. Every level of the grid hides twelve pentagons.",
+   "caps": "The *catch: | a sphere can't be | *only hexagons. | Every level hides | *12 pentagons."
+  },
+  {
+   "text": "And a big hexagon doesn't split perfectly into seven small ones. They only roughly fit inside.",
+   "caps": "And a big hexagon | doesn't split *perfectly | into *seven. | They only *roughly fit."
+  },
+  {
+   "text": "Uber didn't choose hexagons for the looks. Every neighbour is the same distance away.",
+   "caps": "Not for the *looks. | Every neighbour | is the *same distance away."
+  }
+ ],
+ "sources": [
+  "Uber Engineering, 'H3: Uber's Hexagonal Hierarchical Spatial Index' (https://www.uber.com/en/blog/h3/, 2018): 'we calculate surge pricing by measuring supply and demand in hexagons in each city'; 'hexagons have only one distance between a hexagon centerpoint and its neighbors', compared to two distances for squares or three distances for triangles'; 'Neighboring hexagons have the useful property of approximating circles'; 'hexagons minimize the quantization error introduced when users move through a city'.",
+  "H3 docs, Overview (https://h3geo.org/docs/core-library/overview) and cell tables (https://h3geo.org/docs/core-library/restable/): 'it is impossible to tile the sphere/icosahedron completely with hexagons; each resolution ... must contain exactly 12 pentagons'.",
+  "H3 docs, Indexing (https://h3geo.org/docs/highlights/indexing): 'Every hexagonal cell ... has seven child cells'; 'Hexagons do not cleanly subdivide into seven finer hexagons'; 'A parent hexagon approximately contains seven children'.",
+  "City, cars and demand heights on screen are illustrations, not real Uber data."
+ ]
+}

@@ -536,5 +536,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C10": {
+    "title": "Why Uber splits cities into hexagons ⬡ #shorts",
+    "summary": "Uber counts riders and drivers per hexagon cell to set surge pricing. Why hexagons? A square's neighbours sit at two distances (side vs corner); a hexagon's six neighbours are all the same distance away, and rings of them make a rough circle. The catch: a sphere can't be all hexagons, so every level of H3 hides 12 pentagons.",
+    "tags": [
+      "uber",
+      "systemdesign",
+      "geospatial",
+      "h3",
+      "datastructures",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
