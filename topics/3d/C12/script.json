@@ -1,0 +1,55 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How your phone knows to show the airport Wi-Fi login",
+ "lines": [
+  {
+   "text": "You join the airport Wi-Fi, and a login page pops up by itself. How does your phone know?",
+   "caps": "You join *airport Wi-Fi, | and a login page | pops up by *itself. | How does it *know?"
+  },
+  {
+   "text": "The moment it connects, your phone quietly requests a test page from its maker.",
+   "caps": "The moment it *connects, | your phone quietly | requests a *test page."
+  },
+  {
+   "text": "On Android, that page should come back empty, a two oh four. On iPhone, it just says Success.",
+   "caps": "On Android: | an empty *204. | On iPhone: | just *Success."
+  },
+  {
+   "text": "But the airport's network grabs that request and answers with its own login page instead.",
+   "caps": "But the airport's network | *grabs that request | and answers with | its own *login page."
+  },
+  {
+   "text": "Wrong answer. So your phone knows it's stuck behind a portal, and opens the sign-in sheet for you.",
+   "caps": "*Wrong answer. | So it knows it's | behind a *portal, | and opens the *sign-in."
+  },
+  {
+   "text": "The test uses plain HTTP, because HTTPS can't be redirected without a security warning.",
+   "caps": "The test uses plain *HTTP, | because *HTTPS can't be redirected | without a *warning."
+  },
+  {
+   "text": "The catch: if the network blocks the test instead of answering it, no pop-up. Just connected, no internet.",
+   "caps": "The *catch: | if the test is *blocked, | no pop-up. | Just *no internet."
+  },
+  {
+   "text": "Stuck? Open a plain HTTP page, and the login usually shows up.",
+   "caps": "*Stuck? | Open a plain *HTTP page, | and the login | usually *appears."
+  },
+  {
+   "text": "The pop-up isn't magic. Your phone just caught a wrong answer.",
+   "caps": "The pop-up isn't *magic. | Your phone caught | a *wrong answer."
+  }
+ ],
+ "sources": [
+  "Wikipedia, Captive portal (https://en.wikipedia.org/wiki/Captive_portal): a device that connects 'sends out an HTTP request to a detection URL predefined by its vendor and expects an HTTP status code 200 OK or 204 No Content'; Google (Android/ChromeOS) http://connectivitycheck.gstatic.com/generate_204 'HTTP status code 204 with an empty body'; Apple http://captive.apple.com/hotspot-detect.html 'HTML with \"Success\"'; 'HTTPS connections cannot be redirected (at least not without triggering security warnings)'.",
+  "SANS ISC diary 33172 (https://isc.sans.edu/diary/33172): Apple expects 'Success'; 'If the system can not connect, Apple's Captive Network Assistant starts to assist the user in logging in'; 'opening any of the URLs above in your browser may redirect you to the sign-in page.'",
+  "Purple, Captive portal detection guide (https://www.purple.ai/guides/captive-portal-detection-cna-android-ncsi): 'If the response is redirected, modified, or blocked, the OS decides that a portal probably exists'; Android shows 'Connected, no internet' when the walled garden is 'blocking connectivitycheck.gstatic.com rather than redirecting'.",
+  "Simplified: 'usually' is deliberate; some networks behave differently. Airport and page designs on screen are illustrations."
+ ]
+}

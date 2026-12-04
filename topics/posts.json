@@ -564,5 +564,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C12": {
+    "title": "How your phone knows to show the airport Wi-Fi login ✈️ #shorts",
+    "summary": "When you join Wi-Fi, your phone quietly requests a test page (an empty 204 on Android, 'Success' on iPhone). An airport network grabs that request and answers with its login page instead, and that wrong answer is how your phone knows to open the sign-in. The catch: if the network blocks the test instead, there's no pop-up, just 'connected, no internet'.",
+    "tags": [
+      "networking",
+      "wifi",
+      "http",
+      "captiveportal",
+      "howthingswork",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
