@@ -2,12 +2,12 @@
 import json, re, sys, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 ID, out = sys.argv[1], pathlib.Path(sys.argv[2])
-posts = json.load(open(root / "topics/posts.json"))
+posts = json.load(open(root / "topics/posts.json", encoding="utf-8"))
 if ID not in posts:
     sys.exit(f"POST FAILED: no entry for {ID} in topics/posts.json")
 p = posts[ID]
 cands = [root / f"topics/3d/{ID}/script.json", root / f"topics/legacy/{ID}/script.json", root / f"topics/specs/{ID}.json"]
-spec = json.load(open(next(c for c in cands if c.exists())))
+spec = json.load(open(next(c for c in cands if c.exists()), encoding="utf-8"))
 urls = []
 for s in spec.get("sources", []):
     for u in re.findall(r"https?://[^\s)\]>,;]+", s if isinstance(s, str) else json.dumps(s)):

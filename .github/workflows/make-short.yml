@@ -56,6 +56,7 @@ jobs:
       - name: Render
         env:
           CI: "true"
+          PYTHONUTF8: "1"   # Windows: read/write every file as UTF-8 (emoji and ₹ in the post text)
           PYTHON: ${{ runner.os == 'Windows' && 'python' || 'python3' }}
           GPU: ${{ inputs.runner == 'self-hosted' && '1' || '' }}
         run: ./make_short.sh "${{ inputs.topic }}"
