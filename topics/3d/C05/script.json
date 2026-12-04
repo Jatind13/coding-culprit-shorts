@@ -1,0 +1,55 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How a site survives 10 AM Tatkal rush",
+ "lines": [
+  {
+   "text": "Ten AM. Tatkal opens, and everyone hits book in the same second. How does a website survive that?",
+   "caps": "*10 AM. | Tatkal *opens, | everyone hits book | at *once. | How does a site *survive?"
+  },
+  {
+   "text": "If every click went straight to the booking servers, they could choke, and then nobody gets a ticket.",
+   "caps": "If every click | hit the *servers, | they could *choke, | and *nobody books."
+  },
+  {
+   "text": "So big ticket sales put a virtual waiting room in front, running outside the main site.",
+   "caps": "So big sales add | a virtual *waiting room, | *outside the main site."
+  },
+  {
+   "text": "You get a place in line and an estimated wait, while the site behind it stays calm.",
+   "caps": "You get a *place in line | and a *wait time. | The site stays *calm."
+  },
+  {
+   "text": "Then the room lets people in at a rate the site can handle. First in, first out.",
+   "caps": "It lets people in | at a *rate the site can handle. | *First in, | first *out."
+  },
+  {
+   "text": "Showed up early? Everyone waiting before the start gets shuffled at zero, like a raffle.",
+   "caps": "Showed up *early? | At zero, | everyone is *shuffled, | like a *raffle."
+  },
+  {
+   "text": "The catch: a waiting room doesn't add a single seat. It only decides the order.",
+   "caps": "The *catch: | it doesn't add | a single *seat. | It only decides the *order."
+  },
+  {
+   "text": "Tatkal is a fixed quota of seats, so even a fair line can leave many people without one.",
+   "caps": "Tatkal is a fixed *quota, | so even a fair line | leaves many | *without one."
+  },
+  {
+   "text": "The waiting room doesn't sell you a seat. It keeps the site alive long enough to sell anyone one.",
+   "caps": "It doesn't sell you | a *seat. | It keeps the site *alive | so anyone *can."
+  }
+ ],
+ "sources": [
+  "Tatkal timing: Business Today (https://www.businesstoday.in/india/story/new-tatkal-ticket-rules-from-april-15-heres-what-irctc-has-to-say-471774-2025-04-11) and Deccan Herald quoting IRCTC's clarification (https://www.deccanherald.com/india/no-change-in-tatkal-booking-system-indian-railways-3491568): Tatkal opens at 10:00 AM for AC classes and 11:00 AM for non-AC, one day before the journey.",
+  "Tatkal quota: 91mobiles (https://www.91mobiles.com/hub/how-to-book-tatkal-ticket-paytm-irctc-website-and-app/) lists the maximum Tatkal accommodation per class (e.g. AC 3 Tier 16 seats per coach, Sleeper 30 percent).",
+  "Queue-it, 'Virtual waiting room' guide (https://queue-it.com/blog/virtual-waiting-room/, fetched 2026-12-04): 'a cloud-based solution used by businesses and organizations to control online traffic'; 'no strain is placed on the target website's servers while visitors wait'; 'you'll see your position in line and your estimated wait time'; 'throttling that traffic back to the site at a rate the site can handle'; 'first-in, first-out order'; pre-queue: 'When the timer hits zero, all visitors in the pre-queue are randomized, just like a raffle.'",
+  "Stated plainly in the video and here: this explains how virtual waiting rooms work for big ticket sales. It does NOT claim IRCTC uses this exact system; the narration says 'big ticket sales'. Queue numbers and wait times on screen are example numbers. 'They could choke' is a general overload statement, not a claim about IRCTC's capacity."
+ ]
+}

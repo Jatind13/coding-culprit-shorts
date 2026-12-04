@@ -466,5 +466,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C05": {
+    "title": "How a site survives the 10 AM Tatkal rush 🚆 #shorts",
+    "summary": "When everyone hits book at the same second, big ticket sales put a virtual waiting room in front of the site: you get a place in line, and the room lets people in at a rate the servers can handle. The catch: it adds no seats, it only decides the order.",
+    "tags": [
+      "tatkal",
+      "irctc",
+      "systemdesign",
+      "backend",
+      "scalability",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
