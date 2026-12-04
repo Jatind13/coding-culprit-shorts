@@ -19,6 +19,13 @@ jobs:
         shell: bash   # Git Bash on a Windows runner, normal bash on Linux
     steps:
       - uses: actions/checkout@v4
+      # Windows PC: put Git Bash on the PATH for the steps below (they all run in bash).
+      - name: Use Git Bash (Windows)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          "C:\Program Files\Git\bin" | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+          & "C:\Program Files\Git\bin\bash.exe" --version
       # GitHub's runner gets Node + Python installed here. On your own PC these steps are skipped and the
       # Node + Python you installed are used (setup-python needs admin rights on Windows and fails without them).
       - uses: actions/setup-node@v4
