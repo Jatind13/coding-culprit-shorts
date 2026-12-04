@@ -452,5 +452,19 @@
       "tech",
       "shorts"
     ]
+  },
+  "C04": {
+    "title": "What 429 Too Many Requests really means ⏳ #shorts",
+    "summary": "A 429 isn't a bug in your code. The server counts your calls in a time window, and when you run out it bounces the rest. Read Retry-After, and if it's missing, wait and double the wait after every failure instead of retrying in a loop.",
+    "tags": [
+      "http",
+      "api",
+      "ratelimiting",
+      "backend",
+      "webdevelopment",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

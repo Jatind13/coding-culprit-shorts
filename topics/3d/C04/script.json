@@ -1,0 +1,54 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "What 429 Too Many Requests really means",
+ "lines": [
+  {
+   "text": "Your app worked fine all day. Then suddenly, every call comes back four twenty-nine. What did you do?",
+   "caps": "Your app worked *fine | all day. | Then every call | comes back *429. | What did you *do?"
+  },
+  {
+   "text": "Nothing broke. The server is telling you: too many requests. Slow down.",
+   "caps": "Nothing *broke. | The server is saying: | too many *requests. | Slow *down."
+  },
+  {
+   "text": "It counts your calls inside a window of time. GitHub, for example, gives you five thousand an hour.",
+   "caps": "It *counts your calls | in a *window of time. | GitHub gives you | *5,000 an hour."
+  },
+  {
+   "text": "Every reply tells you how many calls you have left, and when the counter resets.",
+   "caps": "Every reply says | how many are *left, | and when it *resets."
+  },
+  {
+   "text": "Hit zero, and every extra call gets bounced with a four twenty-nine.",
+   "caps": "Hit *zero, | and every extra call | gets *bounced."
+  },
+  {
+   "text": "Sometimes it even tells you how long to wait. That's the Retry-After header.",
+   "caps": "Sometimes it says | how long to *wait. | That's *Retry-After."
+  },
+  {
+   "text": "The catch: if your code retries instantly in a loop, you burn more calls and stay blocked.",
+   "caps": "The *catch: | retry *instantly | in a loop, | and you stay *blocked."
+  },
+  {
+   "text": "So wait the time it gives you. No time given? Wait, and double the wait after every failure.",
+   "caps": "Wait the time | it *gives you. | No time? | *Double the wait | after every *failure."
+  },
+  {
+   "text": "Four twenty-nine isn't a bug in your code. It's the server asking you to breathe.",
+   "caps": "429 isn't a *bug. | It's the server | asking you to *breathe."
+  }
+ ],
+ "sources": [
+  "RFC 6585 section 4 (https://www.rfc-editor.org/rfc/rfc6585#section-4, fetched 2026-12-04): 'The 429 status code indicates that the user has sent too many requests in a given amount of time (\"rate limiting\")'; responses 'MAY include a Retry-After header indicating how long to wait before making a new request.'",
+  "GitHub Docs, Rate limits for the REST API (https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api, fetched 2026-12-04): authenticated requests count towards 'your personal rate limit of 5,000 requests per hour'; x-ratelimit-remaining = 'The number of requests remaining in the current rate limit window'; x-ratelimit-reset = when the window resets; exceeding returns 403 or 429; with retry-after 'you should not retry your request until after that many seconds has elapsed'; otherwise 'wait for an exponentially increasing amount of time between retries'.",
+  "Simplification stated plainly: 'every reply' refers to APIs that send rate-limit headers, as GitHub does; header names differ by API. Counter numbers on screen are examples."
+ ]
+}
