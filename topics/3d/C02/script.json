@@ -1,0 +1,55 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How UPI moves your money in seconds",
+ "lines": [
+  {
+   "text": "You scan, type four digits, and the money lands in another bank in a second. So who actually moved it?",
+   "caps": "You scan, | type four *digits, | and the money lands | in another *bank. | So who actually *moved it?"
+  },
+  {
+   "text": "Not your app. Google Pay or PhonePe never holds your money.",
+   "caps": "Not your *app. | It never *holds | your money."
+  },
+  {
+   "text": "Your app hands the request to NPCI, the network that connects every UPI app to every bank.",
+   "caps": "Your app hands it to *NPCI, | the *network | that connects every app | to every *bank."
+  },
+  {
+   "text": "First, your phone itself is one proof, and the PIN you type is the second.",
+   "caps": "Your *phone | is proof *one, | the *PIN | is proof *two."
+  },
+  {
+   "text": "Your bank checks that PIN, and takes the money out of your account.",
+   "caps": "Your bank *checks the PIN | and takes the money *out."
+  },
+  {
+   "text": "Then the shop's bank credits the shop's account. Done.",
+   "caps": "Then the shop's bank | *credits the shop. | *Done."
+  },
+  {
+   "text": "But here's the catch: your PIN only ever sends money. You never need it to receive.",
+   "caps": "Here's the *catch: | your PIN only *sends money. | You never need it | to *receive."
+  },
+  {
+   "text": "So if a request says enter your PIN to get paid, it's taking money out. Reject it.",
+   "caps": "So if it says | enter your PIN | to get *paid, | it's taking money *out. | *Reject it."
+  },
+  {
+   "text": "Your app didn't move a rupee. Your bank did, and NPCI carried the message.",
+   "caps": "Your app didn't move | a *rupee. | Your *bank did, | and NPCI carried the *message."
+  }
+ ],
+ "sources": [
+  "NPCI, UPI Product Booklet (https://www.npci.org.in/PDF/npci/upi/Product-Booklet.pdf, fetched 2026-12-04): 'NPCI is the owner, network operator, service provider, and coordinator of the UPI Network'; payer PSP onboards the customer into a UPI app and handles approval of transactions; 'The remitting bank also holds the responsibility of authenticating the UPI PIN set by the customer' and debits the account; 'The bank receiving the funds ... will be acting as a beneficiary bank'; '1-click 2-factor authentication where the second factor of authentication is the UPI PIN' (the device is the first); UPI ID is 'known as a Virtual Address'; real-time, round-the-clock.",
+  "Cashfree, 'What is UPI' (https://www.cashfree.com/blog/upi-full-form-meaning-how-it-works/, fetched 2026-12-04): 'Check the recipient's name and UPI ID before you approve a payment'; 'Reject collect requests you do not recognise.'",
+  "Inference stated plainly: the PIN is the second factor that authorises a debit from the payer's account, so receiving money never needs it. Example amounts (₹250, balances) are illustrations, labelled on screen.",
+  "Google Pay and PhonePe are named only as examples of UPI apps."
+ ]
+}

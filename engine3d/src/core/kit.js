@@ -59,7 +59,7 @@ export function phone({ h = 1.5 } = {}) {
   const body = new THREE.Mesh(new RoundedBoxGeometry(w, h, 0.07, 4, 0.06), gloss('#0E1219', { metalness: 0.7, roughness: 0.25 }));
   group.add(body);
   const screen = canvasTex(512, 1048);
-  const sm = new THREE.Mesh(new THREE.PlaneGeometry(w * 0.92, h * 0.95), new THREE.MeshBasicMaterial({ map: screen.tex, toneMapped: false }));
+  const sm = new THREE.Mesh(new THREE.PlaneGeometry(w * 0.92, h * 0.95), new THREE.MeshBasicMaterial({ map: screen.tex, color: '#B8C0CC', toneMapped: false }));
   sm.position.z = 0.0365; group.add(sm);
   return { group, screen, body };
 }

@@ -427,5 +427,16 @@
    "database",
    "softwareengineering"
   ]
+ },
+ "C02": {
+  "title": "How UPI Moves Your Money in Seconds (Your App Never Holds It)",
+  "summary": "Your UPI app never holds your money. NPCI runs the network between every app and every bank: your phone is proof one, your UPI PIN is proof two, your bank checks the PIN and debits you, and the shop's bank credits them. The catch: the PIN only ever sends money. If a request asks for your PIN to receive, reject it.",
+  "tags": [
+   "upi",
+   "fintech",
+   "systemdesign",
+   "india",
+   "softwareengineering"
+  ]
  }
 }
