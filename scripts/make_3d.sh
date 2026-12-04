@@ -25,7 +25,7 @@ START=$(date +%s)
 node tools/capture.mjs video "$OUT/$ID.mp4" 2>&1 | tr "\r" "\n" | tail -40
 echo "render took $(( ($(date +%s) - START) / 60 )) min"
 CT=$($PY -c "import json;L=json.load(open('data/lines.json'))['lines'];print(round(L[0]['start']+1.0,2))")
-node tools/capture.mjs frames review/cover "$CT" | tail -1; cp review/cover/*.jpg "$OUT/$ID-cover.jpg"; cp review/all.jpg "$OUT/$ID-review-sheet.jpg"; cp script.json "$OUT/$ID-script.json"; python3 "$HERE/scripts/post.py" "$ID" "$OUT/$ID-post.txt"
+node tools/capture.mjs frames review/cover "$CT" | tail -1; cp review/cover/*.jpg "$OUT/$ID-cover.jpg"; cp review/all.jpg "$OUT/$ID-review-sheet.jpg"; cp script.json "$OUT/$ID-script.json"; $PY "$HERE/scripts/post.py" "$ID" "$OUT/$ID-post.txt"
 $PY - <<PY2
 import subprocess,re
 o="$OUT/$ID.mp4"

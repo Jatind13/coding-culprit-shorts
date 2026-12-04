@@ -14,6 +14,9 @@ jobs:
   render:
     runs-on: ${{ inputs.runner }}
     timeout-minutes: 180
+    defaults:
+      run:
+        shell: bash   # Git Bash on a Windows runner, normal bash on Linux
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,6 +35,9 @@ jobs:
             ~/.faceless-shorts
             ~/.cache/huggingface
           key: models-v1
+      - name: Check tools on this machine
+        run: |
+          node --version; python --version; ffmpeg -version | head -1
       - name: Download models (first run only)
         run: |
           python scripts/voice.py --download
@@ -39,6 +45,7 @@ jobs:
       - name: Render
         env:
           CI: "true"
+          PYTHON: ${{ runner.os == 'Windows' && 'python' || 'python3' }}
           GPU: ${{ inputs.runner == 'self-hosted' && '1' || '' }}
         run: ./make_short.sh "${{ inputs.topic }}"
       - name: Upload for review
