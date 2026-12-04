@@ -1,0 +1,59 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "title": "What is caching and how it works",
+ "style": "blueprint3d",
+ "lines": [
+  {
+   "text": "Your database is slow. So why does your app feel instant?",
+   "caps": "Your database is *slow. | So why does your app feel *instant?"
+  },
+  {
+   "text": "Every request travels to the database, and on a spinning disk, one seek alone takes about eight milliseconds.",
+   "caps": "Every *request travels | to the *database, | and on a spinning *disk, | one seek alone takes | about eight *milliseconds."
+  },
+  {
+   "text": "Now a million users ask for the same post.",
+   "caps": "Now a *million users | ask for the *same post."
+  },
+  {
+   "text": "So we put a cache in front: a small, fast store that keeps copies in memory.",
+   "caps": "So we put a *cache in front: | a small, *fast store | that keeps copies | in *memory."
+  },
+  {
+   "text": "Memory answers in about a hundred nanoseconds. That's eighty thousand times faster.",
+   "caps": "Memory answers in about | a hundred *nanoseconds. | That's eighty thousand times *faster."
+  },
+  {
+   "text": "First request: a miss. The app reads the database, then saves a copy.",
+   "caps": "First request: | a *miss. | The app reads the *database, | then saves a *copy."
+  },
+  {
+   "text": "Every request after that is a hit, served straight from memory.",
+   "caps": "Every request after that | is a *hit, | served straight from *memory."
+  },
+  {
+   "text": "The catch: when the real data changes, that copy goes stale.",
+   "caps": "The *catch: | when the real data *changes, | that copy goes *stale."
+  },
+  {
+   "text": "So every copy gets an expiry time, and when the cache fills up, the least recently used item gets kicked out.",
+   "caps": "So every copy gets | an *expiry time, | and when the cache *fills up, | the least recently *used item | gets kicked *out."
+  },
+  {
+   "text": "Your database is still slow. Your app just stopped asking it.",
+   "caps": "Your database is still *slow. | Your app just stopped *asking it."
+  }
+ ],
+ "sources": [
+  "AWS, 'Caching Overview' (https://aws.amazon.com/caching/, fetched 2026-12-04): a cache is 'a high-speed data storage layer which stores a subset of data, typically transient in nature'; data 'is generally stored in fast access hardware such as RAM'; TTLs 'can be applied to expire the data'.",
+  "Peter Norvig, 'Teach Yourself Programming in Ten Years', timing table (https://norvig.com/21-days.html, fetched 2026-12-04): 'fetch from main memory' 100 nanosec; 'fetch from new disk location (seek)' 8,000,000 nanosec (8 ms, spinning disk). 8,000,000 / 100 = 80,000.",
+  "Microsoft Azure Architecture Center, 'Cache-Aside pattern' (https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside, fetched 2026-12-04): on a cache miss the app reads the data store, adds the item to the cache and returns it; between a write and the next read 'a reader can ... briefly see stale data'; expiration policy; 'Most caches adopt a least-recently-used policy to select items for eviction'.",
+  "Illustration only: 'a million users ask for the same post' and the response-time readouts are example numbers, labelled on screen."
+ ]
+}

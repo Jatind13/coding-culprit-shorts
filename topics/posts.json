@@ -416,5 +416,16 @@
    "systemdesign",
    "softwareengineering"
   ]
+ },
+ "C01": {
+  "title": "What Is Caching? Why Your Slow Database Feels Instant",
+  "summary": "Every request to the database waits on slow storage. A cache keeps a copy in memory, about 80,000 times faster than one spinning-disk seek. The catch: copies go stale, so they get an expiry time, and when the cache fills up the least recently used item is evicted.",
+  "tags": [
+   "caching",
+   "systemdesign",
+   "backend",
+   "database",
+   "softwareengineering"
+  ]
  }
 }

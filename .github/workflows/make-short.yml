@@ -3,12 +3,17 @@ on:
   workflow_dispatch:
     inputs:
       topic:
-        description: "Topic id, e.g. T03 (needs topics/specs/T03.json)"
+        description: "Topic id, e.g. T03 or C01 (C = Blueprint 3D, takes ~45 min on GitHub's free runner)"
         required: true
+      runner:
+        description: "Where to render: GitHub's free runner, or your own computer (self-hosted runner, uses your graphics card)"
+        type: choice
+        options: [ubuntu-latest, self-hosted]
+        default: ubuntu-latest
 jobs:
   render:
-    runs-on: ubuntu-latest
-    timeout-minutes: 40
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -16,6 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11", cache: pip }
       - name: System packages
+        if: inputs.runner == 'ubuntu-latest'
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Python packages
         run: pip install -r requirements.txt
@@ -33,6 +39,7 @@ jobs:
       - name: Render
         env:
           CI: "true"
+          GPU: ${{ inputs.runner == 'self-hosted' && '1' || '' }}
         run: ./make_short.sh "${{ inputs.topic }}"
       - name: Upload for review
         if: always()
