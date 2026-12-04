@@ -1,0 +1,55 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How Google Docs lets two people type at once",
+ "lines": [
+  {
+   "text": "Two people type in the same Google Doc at the same moment. Why doesn't one of them wipe out the other?",
+   "caps": "Two people type | in the *same doc | at the same *moment. | Why doesn't one | *wipe out the other?"
+  },
+  {
+   "text": "Every keystroke is sent as a tiny change, like insert this letter at this position.",
+   "caps": "Every keystroke | is a tiny *change: | insert this, | at this *position."
+  },
+  {
+   "text": "Say the doc says hello world. You add an exclamation mark at position eleven, while your friend deletes the first word.",
+   "caps": "You add *! | at position *11, | while your friend | deletes the first *word."
+  },
+  {
+   "text": "Apply your change as it is, and position eleven now points past the end.",
+   "caps": "Apply yours *as is, | and *11 now points | past the *end."
+  },
+  {
+   "text": "So your change gets transformed. Their delete shifted the text left by six, so eleven becomes five.",
+   "caps": "So yours gets *transformed. | Their delete shifted it | left by *six, | so 11 becomes *5."
+  },
+  {
+   "text": "That's called operational transformation, and a server keeps one ordered log of every change.",
+   "caps": "That's *operational transformation. | A *server keeps | one ordered *log."
+  },
+  {
+   "text": "The catch: your next edits wait in a pending list until the server confirms the last one.",
+   "caps": "The *catch: | your next edits *wait | until the server | *confirms the last one."
+  },
+  {
+   "text": "You see your own typing instantly, while everyone else gets it once it's through.",
+   "caps": "You see yours *instantly. | Everyone else | sees it once | it's *through."
+  },
+  {
+   "text": "Nobody's edit wins. Every change just gets rewritten to fit.",
+   "caps": "Nobody's edit *wins. | Every change | gets *rewritten to fit."
+  }
+ ],
+ "sources": [
+  "Google Drive Blog, 'What's different about the new Google Docs: Conflict resolution' (https://drive.googleblog.com/2010/09/whats-different-about-new-google-docs_22.html): changes are represented as operations such as InsertText/ApplyStyle at positions (e.g. '{ApplyStyle Bold @10-23}'); concurrent changes are shifted, and 'The algorithm that we use to handle these shifts is called operational transformation (OT).'",
+  "Google Drive Blog, 'Making collaboration fast' (https://drive.googleblog.com/2010/09/whats-different-about-new-google-docs.html): 'Until Luiz recieves an acknowledgement of his first change, his client will keep all new changes in the pending list'; 'the server stored Luiz's first change in its revision log'; the server transforms a sent change against changes it already has.",
+  "Google Developers Blog, Drive Realtime API (https://developers.googleblog.com/2013/03/build-collaborative-apps-with-google.html): 'Because the Drive Realtime API is based on operational transformation (OT), local changes are reflected instantly, even on high-latency networks.'",
+  "Stated plainly: this is how Google described Google Docs in 2010; today's implementation may differ. The 'hello world' example and positions are illustrations."
+ ]
+}

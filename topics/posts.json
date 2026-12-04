@@ -592,5 +592,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C14": {
+    "title": "How Google Docs lets two people type at once ✍️ #shorts",
+    "summary": "Every keystroke in Google Docs is a tiny change like 'insert ! at position 11'. If your friend deletes the first word at the same moment, your change is transformed so 11 becomes 5. That's operational transformation, with a server keeping one ordered log of every change. The catch: your next edits wait until the server confirms the last one.",
+    "tags": [
+      "googledocs",
+      "systemdesign",
+      "distributedsystems",
+      "realtime",
+      "algorithms",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
