@@ -550,5 +550,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C11": {
+    "title": "What 'Cannot read properties of undefined' really means 🐞 #shorts",
+    "summary": "JavaScript walks user.address.city one dot at a time. If address is missing, that step is undefined, and undefined has no properties, so reading city crashes. The name in the brackets is what it failed to read; the bug is one step to its left. ?. stops the crash but can hide the bug, so add a fallback.",
+    "tags": [
+      "javascript",
+      "debugging",
+      "webdevelopment",
+      "frontend",
+      "typescript",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

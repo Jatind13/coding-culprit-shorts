@@ -1,0 +1,51 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "What 'Cannot read properties of undefined' really means",
+ "lines": [
+  {
+   "text": "Cannot read properties of undefined. The most famous JavaScript error. So what is it actually telling you?",
+   "caps": "Cannot read properties | of *undefined. | So what is it | actually *telling you?"
+  },
+  {
+   "text": "You wrote user dot address dot city. JavaScript walks that chain one dot at a time.",
+   "caps": "You wrote | user.address.*city. | JavaScript walks it | one *dot at a time."
+  },
+  {
+   "text": "User is there. But address is missing, so that step gives back undefined.",
+   "caps": "*user is there. | But *address is missing, | so that step | gives back *undefined."
+  },
+  {
+   "text": "Then it tries to read city from undefined, and undefined has no properties at all. Crash.",
+   "caps": "Then it reads *city | from undefined, | which has *no properties. | *Crash."
+  },
+  {
+   "text": "The name in the brackets, reading city, is what it failed to read. The problem is one step to its left.",
+   "caps": "The name in the *brackets | is what it failed to read. | The problem is | one step *left."
+  },
+  {
+   "text": "The quick fix is question mark dot. It stops at the missing step and gives undefined instead of crashing.",
+   "caps": "The quick fix: | *?. | It stops at the gap | instead of *crashing."
+  },
+  {
+   "text": "The catch: that hides the crash, not the bug. Your page quietly shows nothing, unless you add a fallback.",
+   "caps": "The *catch: | it hides the *crash, | not the *bug. | Add a *fallback."
+  },
+  {
+   "text": "So read the brackets, then look one step left. That's where your undefined lives.",
+   "caps": "Read the *brackets, | then look one step *left. | That's where | undefined *lives."
+  }
+ ],
+ "sources": [
+  "MDN, 'TypeError: null/undefined has no properties' (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/no_properties): V8 message 'TypeError: Cannot read properties of undefined (reading 'x')'; 'Both null and undefined have no properties you could access.'",
+  "MDN, Optional chaining (?.) (https://developer.mozilla.org/en-us/docs/Web/JavaScript/Reference/Operators/Optional_chaining): 'If the object accessed or function called using this operator is undefined or null, the expression short circuits and evaluates to undefined instead of throwing an error'; example: without ?. 'this would throw an error: \"Cannot read properties of undefined (reading '42')\"'.",
+  "V8 blog, Optional chaining (https://v8.dev/features/optional-chaining): fallback with ?? e.g. object?.names?.middle ?? '(no middle name)'.",
+  "Reading of the message: the name in brackets is the property being read; the value to its left in the chain is the undefined one (follows from MDN's definition). Example object and page are illustrations."
+ ]
+}
