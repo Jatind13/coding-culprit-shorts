@@ -1,0 +1,54 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Where your WhatsApp message waits when they're offline",
+ "lines": [
+  {
+   "text": "Your friend's phone is switched off. You hit send anyway. So where does that message wait?",
+   "caps": "Your friend's phone | is *off. | You hit *send anyway. | So where does it *wait?"
+  },
+  {
+   "text": "Not on your phone. It goes up to WhatsApp's servers, and you get one grey tick. Sent.",
+   "caps": "Not on your *phone. | It goes to WhatsApp's *servers. | One grey *tick. | *Sent."
+  },
+  {
+   "text": "The server can't hand it over yet, so it keeps the message, encrypted, until it can.",
+   "caps": "It can't hand it over *yet, | so it *keeps it, | *encrypted, | until it can."
+  },
+  {
+   "text": "The moment your friend's phone comes back online, the server delivers it.",
+   "caps": "The moment their phone | comes back *online, | the server *delivers it."
+  },
+  {
+   "text": "It lands on their phone, and your one tick becomes two. Delivered.",
+   "caps": "It *lands, | and one tick | becomes *two. | *Delivered."
+  },
+  {
+   "text": "And once it's delivered, WhatsApp says the copy on its servers is deleted.",
+   "caps": "Once it's delivered, | the server's copy | is *deleted."
+  },
+  {
+   "text": "The catch: it won't wait forever. Still undelivered after thirty days? It's deleted.",
+   "caps": "The *catch: | it won't wait *forever. | After *30 days, | it's *gone."
+  },
+  {
+   "text": "When they open the chat, both ticks turn blue, unless read receipts are switched off.",
+   "caps": "When they *open it, | both ticks turn *blue, | unless read receipts | are *off."
+  },
+  {
+   "text": "So one tick means the server has it. Two ticks mean their phone does.",
+   "caps": "One tick: | the *server has it. | Two ticks: | their *phone does."
+  }
+ ],
+ "sources": [
+  "WhatsApp Privacy Policy, 'Your Messages' (https://www.whatsapp.com/legal/privacy-policy, fetched 2026-12-04): 'We do not retain your messages in the ordinary course of providing our Services'; 'Once your messages are delivered, they are deleted from our servers.'; 'If a message cannot be delivered immediately (for example, if the recipient is offline), we keep it in encrypted form on our servers for up to 30 days as we try to deliver it. If a message is still undelivered after 30 days, we delete it.'",
+  "Check marks: WhatsApp Help Center 'How to check read receipts' (https://faq.whatsapp.com/665923838265756/) and MakeUseOf (https://www.makeuseof.com/what-do-check-marks-whatsapp-mean/): one grey check = sent, not yet delivered; two grey = delivered to the recipient's phone, not opened; two blue = read. WhatsApp Help: if you don't see blue checks, 'You or your recipient might have disabled read receipts'.",
+  "Simplification stated plainly: the server path and the 'delivers it when the phone is back online' step are drawn simply; this describes one-to-one chats (in groups, two ticks need everyone)."
+ ]
+}

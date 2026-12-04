@@ -480,5 +480,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C06": {
+    "title": "Where your WhatsApp message waits when they're offline 📱 #shorts",
+    "summary": "Send a message to a phone that's off and it waits on WhatsApp's servers, encrypted. One tick means the server has it; two ticks mean their phone does. Once delivered, the server copy is deleted, and an undelivered message is deleted after 30 days.",
+    "tags": [
+      "whatsapp",
+      "messaging",
+      "systemdesign",
+      "backend",
+      "distributedsystems",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
