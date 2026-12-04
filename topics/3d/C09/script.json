@@ -1,0 +1,54 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lead": 0.35,
+ "outro": 1.0,
+ "gap": 0.26,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How authenticator codes work offline",
+ "lines": [
+  {
+   "text": "Your authenticator app has no internet connection. So how does it show the exact code the website expects?",
+   "caps": "Your authenticator | has no *internet. | So how does it know | the *exact code?"
+  },
+  {
+   "text": "When you scanned that QR code, your phone and the website both saved the same secret key.",
+   "caps": "When you scanned the *QR, | both sides saved | the same *secret key."
+  },
+  {
+   "text": "From then on, nobody sends the code. Both sides calculate it.",
+   "caps": "From then on, | nobody *sends the code. | Both sides *calculate it."
+  },
+  {
+   "text": "They take that secret, plus the current time, counted in thirty-second steps.",
+   "caps": "The *secret, | plus the *time, | counted in *30-second steps."
+  },
+  {
+   "text": "A hash function mixes the two and trims the result to a short code. Same inputs, same code.",
+   "caps": "A *hash mixes them | into a short *code. | Same inputs, | *same code."
+  },
+  {
+   "text": "Thirty seconds later, the time step changes, so the code changes too.",
+   "caps": "*30 seconds later, | the step *changes, | so the code *changes."
+  },
+  {
+   "text": "The catch: a code works for its whole window. If a fake site tricks you into typing it, they can use it right away.",
+   "caps": "The *catch: | a code works | for its whole *window. | A fake site | can use it *instantly."
+  },
+  {
+   "text": "And both sides need the right time, so a phone clock that's far off makes wrong codes.",
+   "caps": "Both sides need | the right *time. | A clock that's *off | makes *wrong codes."
+  },
+  {
+   "text": "No internet needed. Just a shared secret, and a shared clock.",
+   "caps": "No *internet needed. | A shared *secret, | and a shared *clock."
+  }
+ ],
+ "sources": [
+  "RFC 6238, TOTP (https://rfc-editor.org/rfc/rfc6238 and https://datatracker.ietf.org/doc/rfc6238): 'we define TOTP as TOTP = HOTP(K, T)'; 'T = (Current Unix time - T0) / X'; 'X represents the time step in seconds (default value X = 30 seconds)'; the prover and verifier 'MUST know or be able to derive the current Unix time'; 'R4: The prover and verifier MUST use the same time-step value X'; HOTP is based on HMAC-SHA-1 and its output 'is truncated to obtain user-friendly values'.",
+  "TOTP draft (https://datatracker.ietf.org/doc/html/draft-mraihi-totp-timebased-03): 'When an OTP is generated and exposed to a third party before it is consumed, the third party can consume the OTP within the Time-step window.'",
+  "IONOS, What is TOTP (https://www.ionos.com/digitalguide/server/security/totp/): 'Both the user and the server know the secret key.' The QR code at setup is how the secret is usually shared; codes on screen are examples."
+ ]
+}

@@ -522,5 +522,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "C09": {
+    "title": "How authenticator codes work with no internet 🔐 #shorts",
+    "summary": "Your authenticator app never receives the code. When you scan the QR, your phone and the site save the same secret; then both combine it with the current time in 30-second steps and hash it into the same short code. The catch: a code is valid for its whole window, so never type it into a site you don't trust.",
+    "tags": [
+      "2fa",
+      "totp",
+      "security",
+      "cybersecurity",
+      "authentication",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
