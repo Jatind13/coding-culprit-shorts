@@ -606,5 +606,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D01": {
+    "title": "Gmail's Undo Send never unsends anything 📧 #shorts",
+    "summary": "Gmail's Undo Send doesn't pull an email back. It holds it for 5 seconds by default (up to 30), and Undo just cancels before it ever leaves. Once it's gone, deleting your sent copy doesn't touch their inbox.",
+    "tags": [
+      "gmail",
+      "email",
+      "techexplained",
+      "howitworks",
+      "softwareengineering",
+      "coding",
+      "tech",
+      "shorts"
+    ]
   }
 }

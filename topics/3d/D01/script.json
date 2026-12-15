@@ -1,0 +1,47 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Gmail's Undo Send never unsends anything",
+ "lines": [
+  {
+   "text": "Gmail's Undo Send never unsends anything.",
+   "caps": "Undo Send | never *unsends | anything."
+  },
+  {
+   "text": "When you hit send, Gmail just holds your email for a few seconds. Five, by default.",
+   "caps": "Gmail just *holds it | for a few seconds. | *Five, by default."
+  },
+  {
+   "text": "That wait is the undo window. Click Undo, and the email was never sent at all.",
+   "caps": "That wait | is the *undo window. | Click Undo: | never *sent."
+  },
+  {
+   "text": "Let the timer run out, and only then does it actually leave.",
+   "caps": "Timer runs *out, | and only then | does it *leave."
+  },
+  {
+   "text": "You can stretch that window to thirty seconds in settings.",
+   "caps": "You can stretch it | to *30 seconds."
+  },
+  {
+   "text": "The catch: once it's gone, nothing pulls it back. Deleting your sent copy doesn't touch their inbox.",
+   "caps": "The *catch: | once it's gone, | it's *gone. | Their inbox | keeps it."
+  },
+  {
+   "text": "It's not undo. It's a short delay with a cancel button.",
+   "caps": "It's not *undo. | It's a *delay | with a *cancel button."
+  }
+ ],
+ "sources": [
+  "Google, 'How to undo send in Gmail for up to 30 seconds' (https://blog.google/products/gmail/how-to-unsend-email-gmail/): 'By default, you'll have five seconds to click Undo, but you can ... extend your undo send window ... up to 30 seconds'; options 5, 10, 20 or 30 seconds.",
+  "Gmail Help (https://support.google.com/mail/answer/2645922): Send cancellation period of 5, 10, 20, or 30 seconds.",
+  "Ask Leo, 'How Does Undo Send Work?' (https://askleo.com/undo-send/): 'When you hit Send, Gmail waits for the period of time you set before sending your message ... as long as it hasn't actually been sent, you can tell Gmail not to send it.'",
+  "Jotform guide (https://www.jotform.com/ai/agents/unsend-email-gmail/): deleting an email from your Sent folder 'will not remove the message from the recipient's inbox'."
+ ]
+}
