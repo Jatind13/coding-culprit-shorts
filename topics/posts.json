@@ -718,5 +718,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D09": {
+    "title": "Why no website can tell you your password 🔐 #shorts",
+    "summary": "A good site never stores your password, only a one-way hash with a random salt per user. At login it hashes what you type and compares. So if a site can email you your old password, it was never hashing it.",
+    "tags": [
+      "passwords",
+      "hashing",
+      "cybersecurity",
+      "websecurity",
+      "backend",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

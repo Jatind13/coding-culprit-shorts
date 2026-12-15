@@ -1,0 +1,47 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Why no website can tell you your password",
+ "lines": [
+  {
+   "text": "No website can tell you your password. Not even the one where you made it.",
+   "caps": "No website can *tell you | your password. | Not even *theirs."
+  },
+  {
+   "text": "A good site never stores your password. It stores a hash.",
+   "caps": "A good site | never stores it. | It stores a *hash."
+  },
+  {
+   "text": "A hash only works one way. You can't turn it back into the password.",
+   "caps": "A hash is *one-way. | You can't turn it | *back."
+  },
+  {
+   "text": "At login, it hashes what you type, and compares the two hashes.",
+   "caps": "At login, | it hashes what you *type | and *compares."
+  },
+  {
+   "text": "Each user also gets a random salt, so two people with the same password get completely different hashes.",
+   "caps": "Plus a random *salt: | same password, | *different hashes."
+  },
+  {
+   "text": "The catch: if a site can email you your old password, it was never hashing it.",
+   "caps": "The *catch: | if a site can *email it to you, | it never *hashed it."
+  },
+  {
+   "text": "That's why forgot password always means reset.",
+   "caps": "That's why *forgot | always means *reset."
+  }
+ ],
+ "sources": [
+  "OWASP Password Storage Cheat Sheet (https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html): 'Hashing is a one-way function (i.e., it is impossible to \"decrypt\" a hash and obtain the original plaintext value)'; 'A salt is a unique, randomly generated string that is added to each password as part of the hashing process.'",
+  "MDN, Insecure passwords (https://developer.mozilla.org/docs/Web/Security/Insecure_passwords): at login the server 'retrieves the hash from the database, hashes the password provided by the user, compares the hashes.'",
+  "Troy Hunt (https://troyhunt.com/we-didnt-encrypt-your-password-we-hashed-it-heres-what-that-means): 'Even with the same password, when combined with a unique salt the resultant hash will, itself, also be unique.'",
+  "ExpressVPN, Salts and hashes (https://expressvpn.com/blog/?p=4018): sites force a reset because they never knew the password, thanks to hashing. The 'email you your old password' line is a plain reading of this."
+ ]
+}
