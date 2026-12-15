@@ -788,5 +788,19 @@
       "devtips",
       "shorts"
     ]
+  },
+  "D14": {
+    "title": "You tap your card. 4 parties say yes in seconds 💳 #shorts",
+    "summary": "Tap, and the shop's payment provider asks its bank (the acquirer), which goes through the card network to your bank (the issuer). Your bank checks the card, the funds and fraud, then approves. The catch: no money moves yet; it's only reserved.",
+    "tags": [
+      "payments",
+      "fintech",
+      "creditcard",
+      "systemdesign",
+      "backend",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

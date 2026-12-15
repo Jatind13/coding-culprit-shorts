@@ -1,0 +1,47 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "You tap your card. 4 parties say yes in seconds",
+ "lines": [
+  {
+   "text": "You tap your card, and in seconds, four parties have agreed to let you pay.",
+   "caps": "You *tap. | In seconds, | *four parties | say yes."
+  },
+  {
+   "text": "The shop's payment provider sends the request to its bank, the acquirer.",
+   "caps": "The shop's provider | asks its bank: | the *acquirer."
+  },
+  {
+   "text": "The acquirer passes it through the card network, like Visa or Mastercard, to your bank, the issuer.",
+   "caps": "Through the *card network | to *your bank: | the *issuer."
+  },
+  {
+   "text": "Your bank checks: is the card valid, is there enough money or credit, does this look like fraud?",
+   "caps": "Valid *card? | Enough *money? | Looks like *fraud?"
+  },
+  {
+   "text": "Approved, and the answer races back the same way.",
+   "caps": "*Approved, | and it races *back."
+  },
+  {
+   "text": "The catch: no money has moved yet. Approval only reserves it. The real transfer happens later.",
+   "caps": "The *catch: | no money *moved. | It's only *reserved."
+  },
+  {
+   "text": "That beep is a promise, not a payment.",
+   "caps": "That beep is a *promise. | Not a *payment."
+  }
+ ],
+ "sources": [
+  "Stripe, 'Card authorization explained' (https://stripe.com/resources/more/card-authorization-explained): 'The acquirer will take the request and send it over to the issuer, via the card network, requesting approval'; the issuer checks the card is valid and funds or credit are available; 'the money itself doesn't move during authorization. That happens right after, during capturing.'",
+  "Stripe, Credit card payment authorization and settlement (https://stripe.com/en-cn/resources/more/credit-card-payment-authorization-and-transaction-settlement-process): issuer approves and 'send[s] an authorisation code back to the payment processor through the card network.'",
+  "Wise, Payment authorisation process (https://wise.com/gb/blog/payment-authorisation-process): approval or decline 'in seconds'; declines for 'insufficient funds, suspected fraud, expired card'.",
+  "'Four parties' = shop's payment provider, acquirer, card network, issuer (simplified)."
+ ]
+}
