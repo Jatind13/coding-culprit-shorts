@@ -620,5 +620,19 @@
       "tech",
       "shorts"
     ]
+  },
+  "D02": {
+    "title": "Deleting a file doesn't delete it 🗑️ #shorts",
+    "summary": "Delete a file and your drive only removes its entry from the file map and marks the space free. The bytes stay until something overwrites them, which is how recovery tools work. The catch: SSDs with TRIM can wipe them much sooner.",
+    "tags": [
+      "computers",
+      "storage",
+      "ssd",
+      "techexplained",
+      "howitworks",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

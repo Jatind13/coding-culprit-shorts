@@ -1,0 +1,46 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Deleting a file doesn't delete it",
+ "lines": [
+  {
+   "text": "Deleting a file doesn't delete it.",
+   "caps": "Deleting a file | doesn't *delete it."
+  },
+  {
+   "text": "Your drive keeps a map of where every file lives.",
+   "caps": "Your drive keeps a *map | of where every file *lives."
+  },
+  {
+   "text": "Delete a file, and the system just removes its entry from that map, and marks the space as free.",
+   "caps": "Delete it, | and only the *map entry goes. | The space is marked *free."
+  },
+  {
+   "text": "The actual bytes are still sitting there, until something new is written on top.",
+   "caps": "The *bytes are still there, | until something new | *overwrites them."
+  },
+  {
+   "text": "That's how recovery tools bring deleted files back.",
+   "caps": "That's how *recovery tools | bring files *back."
+  },
+  {
+   "text": "The catch: on SSDs, a command called TRIM can wipe those blocks much sooner, so recovery often fails.",
+   "caps": "The *catch: | on SSDs, *TRIM | can wipe them sooner. | Recovery often *fails."
+  },
+  {
+   "text": "On a hard drive, deleted means forgotten. Not erased.",
+   "caps": "Deleted means *forgotten. | Not *erased."
+  }
+ ],
+ "sources": [
+  "Univ. of Tartu, Information Security course, 'Hidden data' (https://courses.cs.ut.ee/2019/infsec/fall/Main/HiddenData): 'In most filesystems deleting a file means that the disk space containing the file is marked \"free\"'; 'As long as the deleted file is not overwritten with new data, it is still accessible (with special software).'",
+  "Wikipedia, Trim (computing) (https://en.wikipedia.org/wiki/Trim_(computing)): file systems handle deletes 'by flagging data blocks as \"not in use\"'; 'a delete will not involve writing to the sectors that contained the data.'",
+  "Make Tech Easier (https://maketecheasier.com/mte-j-deleting-a-file-usually-doesnt-erase-it-windows-marks-the-space-as-free-hdd-data-can-linger-and-ssds-may-clear-it-with-trim/): on a hard drive data remains until overwritten; 'On an SSD, a storage feature called TRIM can make deleted data inaccessible much sooner.'"
+ ]
+}
