@@ -662,5 +662,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D05": {
+    "title": "'I'm not a robot': the click isn't the test 🤖 #shorts",
+    "summary": "Google's reCAPTCHA checkbox runs a risk analysis on your whole engagement: before, during and after the click. Confident you're human? One click. Not sure? You get the picture puzzle. Some sites now run it invisibly.",
+    "tags": [
+      "captcha",
+      "recaptcha",
+      "websecurity",
+      "techexplained",
+      "howitworks",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

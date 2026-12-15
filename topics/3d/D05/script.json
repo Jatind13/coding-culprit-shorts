@@ -1,0 +1,46 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "'I'm not a robot': the click isn't the test",
+ "lines": [
+  {
+   "text": "Clicking 'I'm not a robot' isn't the test. Everything around the click is.",
+   "caps": "The click | isn't the *test. | Everything *around it is."
+  },
+  {
+   "text": "That checkbox is Google's reCAPTCHA.",
+   "caps": "That box is | Google's *reCAPTCHA."
+  },
+  {
+   "text": "Its risk analysis looks at your whole engagement: before, during, and after the click.",
+   "caps": "It looks at | *before, | *during, | and *after the click."
+  },
+  {
+   "text": "If it's confident you're human, one click is enough.",
+   "caps": "Confident you're *human? | One *click."
+  },
+  {
+   "text": "Not sure? It hands you a puzzle to get more clues. Select every traffic light.",
+   "caps": "Not *sure? | You get the *puzzle. | Every *traffic light."
+  },
+  {
+   "text": "The catch: some sites now run it invisibly, with no checkbox at all.",
+   "caps": "The *catch: | some sites run it | *invisibly."
+  },
+  {
+   "text": "The box isn't asking a question. It's checking the answer you already gave.",
+   "caps": "It isn't *asking. | It's *checking."
+  }
+ ],
+ "sources": [
+  "Google Security Blog, 'Are you a robot? Introducing No CAPTCHA reCAPTCHA' (Dec 3, 2014, https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html): 'an Advanced Risk Analysis backend for reCAPTCHA that actively considers a user's entire engagement with the CAPTCHA—before, during, and after—to determine whether that user is a human'; 'with just a single click, they'll confirm they are not a robot'; 'In cases when the risk analysis engine can't confidently predict ... it will prompt a CAPTCHA to elicit more cues'.",
+  "The Next Web (Mar 9, 2017, https://thenextweb.com/news/googles-ai-is-so-smart-it-doesnt-need-to-ask-you-if-youre-not-a-robot-anymore): Invisible reCAPTCHA 'doesn't even need the checkbox'.",
+  "'Traffic light' puzzle is an example of the image challenge."
+ ]
+}
