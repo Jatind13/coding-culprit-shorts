@@ -1,0 +1,50 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Two withdrawals, same millisecond: the bank loses money",
+ "lines": [
+  {
+   "text": "Two withdrawals hit the same account in the same millisecond. One of them disappears.",
+   "caps": "Two withdrawals, | same *millisecond. | One *disappears."
+  },
+  {
+   "text": "Your balance is five hundred.",
+   "caps": "Balance: | *500."
+  },
+  {
+   "text": "Request A reads five hundred. Request B also reads five hundred.",
+   "caps": "A reads *500. | B *also reads 500."
+  },
+  {
+   "text": "A takes four hundred and writes one hundred. Then B takes three hundred and writes two hundred.",
+   "caps": "A writes *100. | Then B writes *200."
+  },
+  {
+   "text": "Seven hundred left the account, but the balance says two hundred. A's withdrawal is lost.",
+   "caps": "*700 left. | Balance says *200. | A's write is *lost."
+  },
+  {
+   "text": "This is a lost update. The fix is to lock the row. With SELECT FOR UPDATE, B waits until A is done.",
+   "caps": "It's a *lost update. | Lock the *row: | B *waits for A."
+  },
+  {
+   "text": "Now B reads one hundred, and gets declined.",
+   "caps": "B reads *100, | and gets *declined."
+  },
+  {
+   "text": "Two requests, one row. Without a lock, the last write wins.",
+   "caps": "Without a *lock, | the *last write | *wins."
+  }
+ ],
+ "sources": [
+  "Aalto University, Databases course, 'Concurrency and isolation' (https://opencs.aalto.fi/en/courses/databases/part-8/3-concurrency-and-isolation): the lost-update problem, two transactions read the same balance, both write back, 'One increment was lost'.",
+  "YugabyteDB, 'SELECT FOR UPDATE in SQL' (https://www.yugabyte.com/key-concepts/select-for-update-in-sql-definition-and-examples/): 'The FOR UPDATE clause on the SELECT ensures no other transaction can touch account_id = 42 between the read and the write. Without it, a concurrent transaction could read the same balance ... leading to a lost update.'",
+  "Sam Owolabi, 'Pessimistic vs Optimistic Locking in PostgreSQL' (https://samowolabi.substack.com/p/optimistic-vs-pessimistic-locking): $500 balance, $400 and $300 withdrawals read the same balance; writes $100 and $200; 'B wins. $400 withdrawal lost.' Amounts here follow that example."
+ ]
+}
