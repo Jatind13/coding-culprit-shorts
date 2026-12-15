@@ -1,0 +1,46 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How Google Maps knows a road is jammed",
+ "lines": [
+  {
+   "text": "Google Maps knows a road is jammed before anyone reports it. How?",
+   "caps": "Maps knows a road is *jammed | before anyone *reports it. | *How?"
+  },
+  {
+   "text": "You are the traffic sensor.",
+   "caps": "*You are | the traffic *sensor."
+  },
+  {
+   "text": "With location turned on, phones running Maps send back anonymous bits of data about how fast they're moving.",
+   "caps": "Phones with location on | send back *anonymous bits | of how *fast they're moving."
+  },
+  {
+   "text": "Thousands of phones crawling on the same road? That road turns red.",
+   "caps": "Thousands of phones | *crawling on one road? | It turns *red."
+  },
+  {
+   "text": "Google says it combines the data, and deletes the start and end points of every trip.",
+   "caps": "Google says it *combines it, | and *deletes | each trip's start and end."
+  },
+  {
+   "text": "The catch: the more phones on a road, the better the guess.",
+   "caps": "The *catch: | more phones, | better *guess."
+  },
+  {
+   "text": "That red line on your map is everyone else's phone, moving slowly.",
+   "caps": "That *red line | is everyone's *phone, | moving *slowly."
+  }
+ ],
+ "sources": [
+  "Official Google Blog, 'The bright side of sitting in traffic: Crowdsourcing road congestion data' (Aug 25, 2009, https://googleblog.blogspot.com/2009/08/bright-side-of-sitting-in-traffic.html): 'When you choose to enable Google Maps with My Location, your phone sends anonymous bits of data back to Google describing how fast you're moving'; 'When we combine your speed with the speed of other phones on the road ... we can get a pretty good picture of live traffic conditions'; 'we find the start and end points of every trip and permanently delete that data'.",
+  "Coverage quoting the post: Search Engine Land (https://searchengineland.com/google-now-using-you-to-provide-traffic-data-to-maps-24529), Dark Reading (https://www.darkreading.com/risk/google-taps-mobile-phones-for-traffic-data).",
+  "'The more phones, the better the guess' is a plain reading of the crowdsourcing method; today's Maps also uses other data sources."
+ ]
+}

@@ -648,5 +648,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D04": {
+    "title": "How Google Maps knows a road is jammed 🚗 #shorts",
+    "summary": "With location on, phones running Google Maps send back anonymous bits of data about how fast they're moving. Thousands of slow phones on one road turn it red. Google says it combines the data and deletes each trip's start and end points.",
+    "tags": [
+      "googlemaps",
+      "traffic",
+      "crowdsourcing",
+      "techexplained",
+      "howitworks",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
