@@ -1,0 +1,45 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Incognito doesn't hide you from your boss",
+ "lines": [
+  {
+   "text": "Incognito mode doesn't hide you from your boss.",
+   "caps": "Incognito | doesn't hide you | from your *boss."
+  },
+  {
+   "text": "It only stops Chrome from keeping your history and site data on your device.",
+   "caps": "It only stops Chrome | saving your *history | on your *device."
+  },
+  {
+   "text": "Your requests still travel across the same network.",
+   "caps": "Your requests still travel | the same *network."
+  },
+  {
+   "text": "Google says your employer, your school, or your internet provider may still see your activity.",
+   "caps": "Your *employer, | your *school, | your *internet provider | may still see it."
+  },
+  {
+   "text": "Sign in to any website, and that site knows exactly who you are.",
+   "caps": "Sign *in, | and that site | knows it's *you."
+  },
+  {
+   "text": "The catch: files you download and bookmarks you save still stay on your device.",
+   "caps": "The *catch: | downloads and *bookmarks | still *stay."
+  },
+  {
+   "text": "Incognito hides you from people using your computer. Not from the internet.",
+   "caps": "It hides you | from your *computer. | Not the *internet."
+  }
+ ],
+ "sources": [
+  "Google Chrome Help, 'Browse in Incognito mode' (https://support.google.com/chrome/answer/95464): 'Websites you visit, including Google sites, and organizations that manage your network, like your school, employer, or internet service provider, may be able to observe your activity in Incognito'; Chrome 'retains bookmarks that you save and files that you download'.",
+  "Google Chrome Help, 'How Chrome Incognito keeps your browsing private' (https://support.google.com/chrome/answer/9845881): 'Browsing in Incognito mode means your activity data isn't saved on your device'; Incognito doesn't prevent you from telling a website who you are: 'If you sign in to any website in Incognito mode, that site will know that you're the one browsing'."
+ ]
+}
