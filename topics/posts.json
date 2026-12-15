@@ -760,5 +760,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D12": {
+    "title": "2 million phones on one server 📡 #shorts",
+    "summary": "In 2012 WhatsApp's engineers reported over 2 million connections on one server, running Erlang on FreeBSD. Most connections sit idle, so the hard part is holding them all; going from 200K to 2 million was mostly removing contention.",
+    "tags": [
+      "scalability",
+      "erlang",
+      "systemdesign",
+      "backend",
+      "distributedsystems",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
