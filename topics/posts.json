@@ -732,5 +732,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D10": {
+    "title": "Passkeys: a login with nothing to steal 🔑 #shorts",
+    "summary": "A passkey is a key pair: the private key stays on your device, the site keeps the public key. To log in, your phone signs a challenge after your fingerprint or face. A fake site gets nothing, and a hacked server only leaks useless public keys.",
+    "tags": [
+      "passkeys",
+      "security",
+      "authentication",
+      "cybersecurity",
+      "webdev",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

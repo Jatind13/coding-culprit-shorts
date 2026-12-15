@@ -1,0 +1,45 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Passkeys: a login with no password to steal",
+ "lines": [
+  {
+   "text": "A passkey logs you in, and there's no password to steal.",
+   "caps": "A passkey logs you in | with *nothing to steal."
+  },
+  {
+   "text": "When you create one, your device makes two keys.",
+   "caps": "Your device makes | *two keys."
+  },
+  {
+   "text": "The private key never leaves your device. The website only gets the public key.",
+   "caps": "The *private key | stays on your *phone. | The site gets the *public key."
+  },
+  {
+   "text": "To log in, the site sends a random challenge. After your fingerprint or face, your phone signs it.",
+   "caps": "The site sends a *challenge. | Your *fingerprint | unlocks the *signature."
+  },
+  {
+   "text": "The site checks that signature with your public key. It matches, you're in.",
+   "caps": "It checks with the *public key. | Match? | You're *in."
+  },
+  {
+   "text": "The twist: a passkey only works on the site it was made for, so a fake site gets nothing.",
+   "caps": "The *twist: | a fake site | gets *nothing."
+  },
+  {
+   "text": "A hacked server only leaks public keys, which can't log anyone in.",
+   "caps": "A hacked server | leaks *public keys. | *Useless."
+  }
+ ],
+ "sources": [
+  "FIDO Alliance, How FIDO works (https://fidoalliance.org/how-fido-works): 'the user's client device creates a new cryptographic key pair that is bound to the web service domain. The device retains the private key and registers the public key with the online service'; 'the user's device must prove possession of the private key by signing a challenge ... once the user verifies the sign-in locally on their device, via ... a biometric, local PIN'; passkeys are 'resistant to phishing'.",
+  "DEV, 'Passkeys explained simply' (https://dev.to/thomasbnt/passkeys-explained-simply-52jk): 'The private key never leaves your device'; 'The server stores only the public key, which is useless to an attacker'."
+ ]
+}
