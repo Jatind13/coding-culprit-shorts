@@ -1,0 +1,46 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "How Find My finds a phone with no internet",
+ "lines": [
+  {
+   "text": "Your lost iPhone has no internet. Find My still shows where it is. How?",
+   "caps": "Your lost phone | has *no internet. | Find My still *finds it."
+  },
+  {
+   "text": "Your phone keeps sending tiny Bluetooth signals.",
+   "caps": "It keeps sending | tiny *Bluetooth signals."
+  },
+  {
+   "text": "Any stranger's Apple device that passes by can pick one up.",
+   "caps": "A *stranger's iPhone | walks past | and *hears it."
+  },
+  {
+   "text": "That device sends the location up to iCloud, encrypted.",
+   "caps": "It sends the *location | to iCloud, | *encrypted."
+  },
+  {
+   "text": "Only your own devices can decrypt it. Apple says even it can't see the location.",
+   "caps": "Only *your devices | can read it. | Not even *Apple."
+  },
+  {
+   "text": "The catch: it needs Apple devices nearby. In an empty field, nobody hears it.",
+   "caps": "The *catch: | it needs devices *nearby. | Empty field? | Nobody *hears it."
+  },
+  {
+   "text": "Your phone wasn't found by a satellite. It was found by a crowd.",
+   "caps": "Not found by a *satellite. | Found by a *crowd."
+  }
+ ],
+ "sources": [
+  "Apple Platform Security, 'Find My security' (https://support.apple.com/guide/security/sec6cbc80fd0/web): 'Find My works offline by sending out short range Bluetooth signals from the missing device that can be detected by other Apple devices in use nearby. Those nearby devices then relay the detected location of the missing device to iCloud'; 'This entire interaction is end-to-end encrypted, anonymous'.",
+  "Apple, Find My & Privacy (https://www.apple.com/legal/privacy/data/en/find-my/): 'The interaction is end-to-end encrypted, and Apple cannot see the location of any offline device or reporting device.'",
+  "'Needs devices nearby' follows from the Bluetooth range described by Apple; 'empty field' is an illustration."
+ ]
+}

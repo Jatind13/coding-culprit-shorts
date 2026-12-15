@@ -676,5 +676,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D06": {
+    "title": "How Find My finds a phone with no internet 📍 #shorts",
+    "summary": "A lost iPhone keeps sending tiny Bluetooth signals. Any Apple device passing by can pick one up and send the location to iCloud, end-to-end encrypted; Apple says even it can't see it. The catch: it needs Apple devices nearby.",
+    "tags": [
+      "iphone",
+      "findmy",
+      "bluetooth",
+      "techexplained",
+      "howitworks",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
