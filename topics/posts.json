@@ -634,5 +634,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D03": {
+    "title": "You paid for 1 TB. Windows says 931 GB. Where did it go? 💾 #shorts",
+    "summary": "Nothing is missing. Drive makers count 1 GB as 1 billion bytes; Windows counts it as 2^30 (about 1.07 billion). The same trillion bytes divided by the bigger unit gives 931. The proper name for Windows' unit is gibibyte.",
+    "tags": [
+      "computers",
+      "storage",
+      "harddrive",
+      "techexplained",
+      "howitworks",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }

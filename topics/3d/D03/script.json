@@ -1,0 +1,46 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "You paid for 1 TB. Windows says 931 GB. Where did it go?",
+ "lines": [
+  {
+   "text": "You paid for one terabyte. Your computer says nine hundred thirty-one gigabytes. Where did the rest go?",
+   "caps": "You paid for *1 TB. | Your computer says *931 GB. | Where did the rest *go?"
+  },
+  {
+   "text": "Nowhere. Not a single byte is missing.",
+   "caps": "*Nowhere. | Not one byte | is *missing."
+  },
+  {
+   "text": "The drive maker counts a gigabyte as one billion bytes.",
+   "caps": "The drive maker: | 1 GB = *1 billion bytes."
+  },
+  {
+   "text": "Windows counts a gigabyte as two to the power thirty. That's about one point oh seven billion.",
+   "caps": "Windows: | 1 GB = *2 to the 30. | About *1.07 billion."
+  },
+  {
+   "text": "Same trillion bytes, divided by a bigger gigabyte, gives nine hundred thirty-one.",
+   "caps": "Same *trillion bytes, | bigger *gigabyte, | *931."
+  },
+  {
+   "text": "The catch: Windows still calls its unit a gigabyte. The proper name is gibibyte.",
+   "caps": "The *catch: | the proper name is | *gibibyte."
+  },
+  {
+   "text": "Your drive isn't smaller. Your computer just uses a bigger ruler.",
+   "caps": "Not *smaller. | Just a *bigger ruler."
+  }
+ ],
+ "sources": [
+  "Seagate, 'Storage capacity measurement standards' (https://www.seagate.com/support/kb/storage-capacity-measurement-standards-194563en/): 'Many people are confused when their operating system reports, for example, that their new 1 Terabyte (1 TB, or 1000 GB) hard drive is reporting only about 931 gigabytes'; binary GB = 2^30 = 1,073,741,824 bytes; decimal GB = 10^9; 'all major disk drive manufacturers use decimal values'.",
+  "NIST, Prefixes for binary multiples (http://physics.nist.gov/cuu/Units/binary.html, referenced by Seagate): gibi (Gi) = 2^30.",
+  "Arithmetic: 10^12 / 2^30 = 931.3."
+ ]
+}
