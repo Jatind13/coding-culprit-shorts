@@ -1,0 +1,46 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.25,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "style": "blueprint3d",
+ "title": "Git says 'detached HEAD'. Your work isn't gone. Yet.",
+ "lines": [
+  {
+   "text": "Git says detached HEAD. Your work isn't gone. Yet.",
+   "caps": "Git says *detached HEAD. | Your work isn't *gone. | *Yet."
+  },
+  {
+   "text": "HEAD is Git's pointer to where you are. Normally it points at a branch.",
+   "caps": "*HEAD is where you are. | Normally, | it points at a *branch."
+  },
+  {
+   "text": "Check out an old commit, and HEAD points straight at that commit instead. That's detached.",
+   "caps": "Check out an old *commit, | and HEAD points | *straight at it."
+  },
+  {
+   "text": "You can still commit there. But no branch is holding those commits.",
+   "caps": "You can still *commit. | But no *branch | is holding them."
+  },
+  {
+   "text": "Switch away, and they're orphaned. Eventually Git garbage collects them.",
+   "caps": "Switch away: | *orphaned. | Then *garbage collected."
+  },
+  {
+   "text": "The fix: before you leave, run git switch dash c, and give it a name. Now a branch holds them.",
+   "caps": "The fix: | *git switch -c | and a *name."
+  },
+  {
+   "text": "Already left? Git reflog still remembers, usually for about thirty days.",
+   "caps": "Already left? | *git reflog | still *remembers."
+  }
+ ],
+ "sources": [
+  "Git documentation, git-checkout 'Detached HEAD' section (https://git-scm.com/docs/git-checkout#_detached_head) and Git's own message: 'You are in detached HEAD state. You can look around, make experimental changes and commit them ... If you want to create a new branch to retain commits you create, you may do so (now or later) by using -c with the switch command.'",
+  "W3Docs, detached HEAD (https://www.w3docs.com/learn-git/detached-head): 'The moment you switch to another branch, they become \"dangling\" ... eventually garbage-collected'; recover with git reflog.",
+  "DeployHQ (https://www.deployhq.com/git/faqs/what-is-git-detached-head): 'Git keeps unreferenced commits for a while (usually 30 days) before garbage collecting them.'"
+ ]
+}

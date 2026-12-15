@@ -774,5 +774,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D13": {
+    "title": "Git says detached HEAD. Your work isn't gone. Yet. 🌿 #shorts",
+    "summary": "Detached HEAD means HEAD points at a commit, not a branch. Commits you make there aren't held by any branch and get garbage collected after you switch away. Fix: git switch -c <name>. Already left? git reflog still remembers.",
+    "tags": [
+      "git",
+      "github",
+      "programming",
+      "developer",
+      "coding",
+      "softwareengineering",
+      "devtips",
+      "shorts"
+    ]
   }
 }
