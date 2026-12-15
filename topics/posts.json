@@ -746,5 +746,19 @@
       "coding",
       "shorts"
     ]
+  },
+  "D11": {
+    "title": "How 7 characters name 3.5 trillion links 🔗 #shorts",
+    "summary": "A link shortener gives each link a number from a counter and writes it in base 62. 62^7 is about 3.5 trillion. The catch: a plain counter is guessable, so real systems scramble the number with a secret first.",
+    "tags": [
+      "systemdesign",
+      "urlshortener",
+      "interview",
+      "backend",
+      "algorithms",
+      "softwareengineering",
+      "coding",
+      "shorts"
+    ]
   }
 }
