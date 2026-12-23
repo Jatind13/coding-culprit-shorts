@@ -1,0 +1,56 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "You tap your card. 4 parties say yes in seconds",
+ "lines": [
+  {
+   "text": "Ravi taps his card, and in two seconds, four parties agree to let him pay.",
+   "caps": "Ravi taps his | card | and in two | seconds | four parties agree | to let him | pay"
+  },
+  {
+   "text": "The café's payment provider sends the request to its bank, the acquirer.",
+   "caps": "The café's payment | provider sends | the request | to its bank | the acquirer"
+  },
+  {
+   "text": "The acquirer passes it through the card network, like Visa or Mastercard,",
+   "caps": "The acquirer passes | it through | the card network | like Visa or | Mastercard"
+  },
+  {
+   "text": "to his bank, the issuer.",
+   "caps": "to his bank | the issuer"
+  },
+  {
+   "text": "His bank checks: is the card valid, is there enough money, does this look like fraud?",
+   "caps": "His bank checks | is the card | valid | is there enough | money | does this look | like fraud?"
+  },
+  {
+   "text": "Approved. And the answer races back the same way.",
+   "caps": "Approved | And the answer | races back | the same way"
+  },
+  {
+   "text": "Beep. But here's the catch: no money has moved yet.",
+   "caps": "Beep | But here's | the catch | no money has | moved yet"
+  },
+  {
+   "text": "Approval only reserves it. The real transfer happens later.",
+   "caps": "Approval only reserves | it | The real transfer | happens later"
+  },
+  {
+   "text": "That beep is a promise, not a payment.",
+   "caps": "That beep | is a promise | not a payment"
+  }
+ ],
+ "sources": [
+  "Stripe, 'Card authorization explained' (https://stripe.com/resources/more/card-authorization-explained): 'The acquirer will take the request and send it over to the issuer, via the card network, requesting approval'; the issuer checks the card is valid and funds or credit are available; 'the money itself doesn't move during authorization. That happens right after, during capturing.'",
+  "Stripe, Credit card payment authorization and settlement (https://stripe.com/en-cn/resources/more/credit-card-payment-authorization-and-transaction-settlement-process): issuer approves and 'send[s] an authorisation code back to the payment processor through the card network.'",
+  "Wise, Payment authorisation process (https://wise.com/gb/blog/payment-authorisation-process): approval or decline 'in seconds'; declines for 'insufficient funds, suspected fraud, expired card'.",
+  "'Four parties' = shop's payment provider, acquirer, card network, issuer (simplified).",
+  "Story note: the characters and the scene are an illustrative scenario, not a real reported case."
+ ]
+}

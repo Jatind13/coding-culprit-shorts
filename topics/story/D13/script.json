@@ -1,0 +1,51 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "Git says 'detached HEAD'. Your work isn't gone. Yet.",
+ "lines": [
+  {
+   "text": "Maya's terminal says: detached HEAD. Her work isn't gone. Yet.",
+   "caps": "Maya's terminal says | detached HEAD | Her work isn't | gone | Yet"
+  },
+  {
+   "text": "HEAD is Git's you are here pointer. Normally, it points at a branch.",
+   "caps": "HEAD is Git's | you are here | pointer | Normally | it points at | a branch"
+  },
+  {
+   "text": "She checked out an old commit, so HEAD points straight at that commit. That's detached.",
+   "caps": "She checked out | an old commit | so HEAD points | straight at that | commit | That's detached"
+  },
+  {
+   "text": "She can still commit there, but no branch is holding those commits.",
+   "caps": "She can still | commit there | but no branch | is holding those | commits"
+  },
+  {
+   "text": "If she switches away, they're orphaned, and eventually Git garbage collects them.",
+   "caps": "If she switches | away | they're orphaned | and eventually Git | garbage collects them"
+  },
+  {
+   "text": "The fix: before she leaves, git switch dash c, and give it a name.",
+   "caps": "The fix | before she leaves | git switch dash | c | and give it | a name"
+  },
+  {
+   "text": "Now a branch holds them.",
+   "caps": "Now a branch | holds them"
+  },
+  {
+   "text": "Already left? Git reflog still remembers, usually for about thirty days.",
+   "caps": "Already left? | Git reflog still | remembers | usually for about | thirty days"
+  }
+ ],
+ "sources": [
+  "Git documentation, git-checkout 'Detached HEAD' section (https://git-scm.com/docs/git-checkout#_detached_head) and Git's own message: 'You are in detached HEAD state. You can look around, make experimental changes and commit them ... If you want to create a new branch to retain commits you create, you may do so (now or later) by using -c with the switch command.'",
+  "W3Docs, detached HEAD (https://www.w3docs.com/learn-git/detached-head): 'The moment you switch to another branch, they become \"dangling\" ... eventually garbage-collected'; recover with git reflog.",
+  "DeployHQ (https://www.deployhq.com/git/faqs/what-is-git-detached-head): 'Git keeps unreferenced commits for a while (usually 30 days) before garbage collecting them.'",
+  "Story note: the characters and the scene are an illustrative scenario, not a real reported case."
+ ]
+}

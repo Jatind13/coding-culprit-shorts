@@ -1,0 +1,56 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "Why no website can tell you your password",
+ "lines": [
+  {
+   "text": "Maya forgot her password, so she asked the website to tell her.",
+   "caps": "Maya forgot her | password | so she asked | the website | to tell her"
+  },
+  {
+   "text": "It couldn't. Not even the site where she made it.",
+   "caps": "It couldn't | Not even | the site where | she made it"
+  },
+  {
+   "text": "Because a good site never stores your password. It stores a hash.",
+   "caps": "Because a good | site never stores | your password | It stores | a hash"
+  },
+  {
+   "text": "A hash is like a blender. Password in, scrambled code out, and you can't un-blend it.",
+   "caps": "A hash | is like | a blender | Password in | scrambled code out | and you can't | un-blend it"
+  },
+  {
+   "text": "When she logs in, the site blends what she types, and compares the two codes.",
+   "caps": "When she logs | in | the site blends | what she types | and compares | the two codes"
+  },
+  {
+   "text": "Ravi uses the exact same password, but every user gets a random salt,",
+   "caps": "Ravi uses | the exact same | password | but every user | gets a random | salt"
+  },
+  {
+   "text": "so their codes come out completely different.",
+   "caps": "so their codes | come out completely | different"
+  },
+  {
+   "text": "The catch: if a site ever emails you your old password, it was never hashing it.",
+   "caps": "The catch | if a site | ever emails you | your old password | it was never | hashing it"
+  },
+  {
+   "text": "That's why forgot password always means reset.",
+   "caps": "That's why forgot | password always means | reset"
+  }
+ ],
+ "sources": [
+  "OWASP Password Storage Cheat Sheet (https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html): 'Hashing is a one-way function (i.e., it is impossible to \"decrypt\" a hash and obtain the original plaintext value)'; 'A salt is a unique, randomly generated string that is added to each password as part of the hashing process.'",
+  "MDN, Insecure passwords (https://developer.mozilla.org/docs/Web/Security/Insecure_passwords): at login the server 'retrieves the hash from the database, hashes the password provided by the user, compares the hashes.'",
+  "Troy Hunt (https://troyhunt.com/we-didnt-encrypt-your-password-we-hashed-it-heres-what-that-means): 'Even with the same password, when combined with a unique salt the resultant hash will, itself, also be unique.'",
+  "ExpressVPN, Salts and hashes (https://expressvpn.com/blog/?p=4018): sites force a reset because they never knew the password, thanks to hashing. The 'email you your old password' line is a plain reading of this.",
+  "Story note: the characters and the scene are an illustrative scenario, not a real reported case."
+ ]
+}

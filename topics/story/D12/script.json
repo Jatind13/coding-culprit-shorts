@@ -1,0 +1,56 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "2 million phones on one server",
+ "lines": [
+  {
+   "text": "Two million phones, connected to one server, at the same time.",
+   "caps": "Two million phones | connected to one | server | at the same | time"
+  },
+  {
+   "text": "That's what WhatsApp's engineers reported, back in twenty twelve.",
+   "caps": "That's what WhatsApp's | engineers reported | back in twenty | twelve"
+  },
+  {
+   "text": "Every phone keeps one connection open, waiting for messages.",
+   "caps": "Every phone keeps | one connection open | waiting for messages"
+  },
+  {
+   "text": "Most of them just sit there, idle. So the hard part isn't speed. It's holding that many at once.",
+   "caps": "Most of them | just sit there | idle | So the hard | part isn't speed | It's holding that | many at once"
+  },
+  {
+   "text": "They ran Erlang on FreeBSD, starting near two hundred thousand.",
+   "caps": "They ran Erlang | on FreeBSD | starting near two | hundred thousand"
+  },
+  {
+   "text": "The road to two million was mostly removing contention.",
+   "caps": "The road | to two million | was mostly removing | contention"
+  },
+  {
+   "text": "The catch: if that one box dies, two million people are cut off.",
+   "caps": "The catch | if that one | box dies | two million people | are cut off"
+  },
+  {
+   "text": "So later, they stopped chasing connections per box.",
+   "caps": "So later | they stopped chasing | connections per box"
+  },
+  {
+   "text": "Two million chats. One machine. Mostly waiting.",
+   "caps": "Two million chats | One machine | Mostly waiting"
+  }
+ ],
+ "sources": [
+  "WhatsApp Blog, '1 million is so 2011' (Jan 6, 2012, https://blog.whatsapp.com/1-million-is-so-2011): 'we are now able to easily push our systems to over 2 million tcp connections'; earlier post (Sept 2011, https://blog.whatsapp.com/on-e-millio-n): 1 million established TCP sessions on a single machine, 'FreeBSD + Erlang'.",
+  "Rick Reed, 'Scaling to Millions of Simultaneous Connections', Erlang Factory SF 2012 (https://www.erlang-factory.com/upload/presentations/558/efsf2012-whatsapp-scaling.pdf): initial loading ~200k connections; 'From 200k to 2M were all contention fixes'.",
+  "High Scalability (https://highscalability.com/how-whatsapp-grew-to-nearly-500-million-users-11000-cores-an/): 'They've gone away from trying to support as many connections per box'.",
+  "The 'one box dies' line is an illustration of the risk, not a quoted reason.",
+  "Story note: the characters and the scene are an illustrative scenario, not a real reported case."
+ ]
+}

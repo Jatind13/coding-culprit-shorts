@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       topic:
-        description: "Topic id, e.g. T03, C01 or E01 (C/D = Blueprint 3D, E = Story 3D characters; 3D takes ~45-60 min on GitHub's free runner)"
+        description: "Topic id, e.g. T03, C01, D08 or E01 (C, D01-D07 = Blueprint 3D; D08-D14 and E = Story 3D characters; 3D takes ~45-60 min on GitHub's free runner)"
         required: true
       runner:
         description: "Where to render: GitHub's free runner, or your own computer (self-hosted runner, uses your graphics card)"

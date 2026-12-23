@@ -1,0 +1,56 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "How 7 characters name 3.5 trillion links",
+ "lines": [
+  {
+   "text": "Maya pastes a giant link, and gets back just seven characters.",
+   "caps": "Maya pastes | a giant link | and gets back | just seven characters"
+  },
+  {
+   "text": "Seven characters can name three and a half trillion links.",
+   "caps": "Seven characters can | name three | and a half | trillion links"
+  },
+  {
+   "text": "The shortener gives every new link a number, from a counter.",
+   "caps": "The shortener gives | every new link | a number | from a counter"
+  },
+  {
+   "text": "Then it writes that number in base sixty-two: digits, lowercase and uppercase letters.",
+   "caps": "Then it writes | that number in | base sixty-two | digits | lowercase and uppercase | letters"
+  },
+  {
+   "text": "Sixty-two to the power seven is about three and a half trillion.",
+   "caps": "Sixty-two to | the power seven | is about three | and a half | trillion"
+  },
+  {
+   "text": "Ravi clicks it. The server decodes the number, finds the long link, and redirects him.",
+   "caps": "Ravi clicks it | The server decodes | the number | finds the long | link | and redirects him"
+  },
+  {
+   "text": "The catch: a plain counter makes links guessable.",
+   "caps": "The catch | a plain counter | makes links guessable"
+  },
+  {
+   "text": "Change one letter, and you land on someone else's link.",
+   "caps": "Change one letter | and you land | on someone else's | link"
+  },
+  {
+   "text": "So real systems scramble the number with a secret first.",
+   "caps": "So real systems | scramble the number | with a secret | first"
+  }
+ ],
+ "sources": [
+  "Exponent, URL shortener system design (https://www.tryexponent.com/courses/system-design-interviews/url-shortener): 'A counter, encoded in base62'; 3.5 trillion possible keys.",
+  "KodeKloud notes, URL Shortener: Hash or Counter (https://notes.kodekloud.com/docs/System-Design-for-Interview-Prep/Warm-Ups-The-Read-Heavy-Classics/URL-Shortener-Hash-or-Counter/page.md): 'Create links by reading a global counter, shuffling the counter with a reversible secret function, then Base62-encoding the result'; 'Seven-character Base62 codes yield up to 62^7 (~3.5 trillion) unique values'.",
+  "Aaron Abiyoga, Designing a scalable URL shortener (https://abiyogaaron.medium.com/designing-a-scalable-url-shortener-handling-100m-urls-per-month-e7f1f9dfe534): a sequential counter 'may be vulnerable to enumeration attacks because the URL is predictable'.",
+  "Arithmetic: 62^7 = 3,521,614,606,208.",
+  "Story note: the characters and the scene are an illustrative scenario, not a real reported case."
+ ]
+}

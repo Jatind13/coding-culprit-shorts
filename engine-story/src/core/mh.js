@@ -105,7 +105,10 @@ export class Person {
     const longS = c.sleeves === 'long';
     const hipY = (this.rest['upperleg01.L'].head.y), waistY = hipY + 0.085, posY = (i) => pos[i * 3 + 1];
     const over = new Map();
+    const NK = this.rest.neck01.head, collarY = (z) => NK.y - 0.004 - 0.05 * Math.min(1, Math.max(0, (z - NK.z + 0.01) / 0.075));   // a round collar, scooped at the front
+    const aboveCollar = (i) => { const n = bn(i), y = posY(i); return y > collarY(pos[i * 3 + 2]) && y > NK.y - 0.08 && (TORSO.test(n) || /^(neck|clavicle|shoulder)/.test(n)); };
     const region = (i) => { if (over.has(i)) return over.get(i); const n = bn(i), y = posY(i);
+      if (aboveCollar(i)) return null;
       if (/^(foot|toe)/.test(n)) return 'shoes';
       if (/^(upperleg|lowerleg)/.test(n)) return 'pants';
       if (/^(pelvis|root)/.test(n)) return y > waistY ? 'shirt' : 'pants';
@@ -122,8 +125,10 @@ export class Person {
     // clothes regions on the tights helper; body faces fully under the clothes are dropped (no poke-through)
     const clothTri = { shirt: [], pants: [], shoes: [] }, covered = new Set();
     for (const t of tris('tights')) { const r = t.map(region).filter((x) => x && x !== 'sleeveEnd'); if (r.length < 2 && !(r.length === 1 && t.map(region).every((x) => x))) continue; if (!r.length) continue;
+      if (t.some(aboveCollar) || t.some((v) => posY(v) > NK.y - 0.03 && Math.abs(pos[v * 3]) > 0.04)) continue;
       const pick = r.includes('shirt') && r.includes('pants') ? 'shirt' : r.includes('shoes') && r.includes('pants') ? 'pants' : r[0]; clothTri[pick].push(t); }
-    const bodyT = tris('body').filter((t) => { const r = t.map(region); return !(r[0] && r[1] && r[2] && r.every((x) => x !== 'sleeveEnd')); });
+    const nearCollar = (v) => posY(v) > collarY(pos[v * 3 + 2]) - 0.035 && posY(v) > NK.y - 0.11;
+    const bodyT = tris('body').filter((t) => { const r = t.map(region); return !(r[0] && r[1] && r[2] && r.every((x) => x !== 'sleeveEnd')) || t.some(nearCollar); });
     // trousers and shoes get their own copy of the tights vertices, so the shirt can hang over the trousers
     { const dmap = new Map(), src = [];
       for (const r of ['pants', 'shoes']) clothTri[r] = clothTri[r].map((t) => t.map((v) => { const k = r + ':' + v; if (!dmap.has(k)) { dmap.set(k, nv0 + src.length); src.push([v, r]); } return dmap.get(k); }));
@@ -226,7 +231,7 @@ export class Person {
           const len = r0.tail.distanceTo(a2), end = vs.filter((v) => new THREE.Vector3(pos[v * 3], pos[v * 3 + 1], pos[v * 3 + 2]).sub(a2).dot(ab) > len * 0.35); if (!end.length) continue; vs.length = 0; vs.push(...end);
           let m = 0; vs.forEach((v) => (m += new THREE.Vector3(pos[v * 3], pos[v * 3 + 1], pos[v * 3 + 2]).sub(a2).dot(ab))); m /= vs.length;
           vs.forEach((v) => { const p = new THREE.Vector3(pos[v * 3], pos[v * 3 + 1], pos[v * 3 + 2]); p.addScaledVector(ab, m - p.clone().sub(a2).dot(ab)); set(v, p); }); }
-        else { let m = 0; vs.forEach((v) => (m += pos[v * 3 + 1])); m /= vs.length; if (g === 'hem') m = Math.min(m, waistY - 0.07); vs.forEach((v) => (pos[v * 3 + 1] = m + (g === 'neck' ? -0.012 * Math.max(0, pos[v * 3 + 2] - (this.rest.neck01.head.z)) / 0.05 : 0))); }
+        else { let m = 0; vs.forEach((v) => (m += pos[v * 3 + 1])); m /= vs.length; if (g === 'hem') m = Math.min(m, waistY - 0.07); vs.forEach((v) => { if (g !== 'neck') pos[v * 3 + 1] = m; else { const cy = collarY(pos[v * 3 + 2]); if (Math.abs(pos[v * 3 + 1] - cy) < 0.025) pos[v * 3 + 1] = cy; else if (pos[v * 3 + 1] > cy) pos[v * 3 + 1] = Math.max(cy, pos[v * 3 + 1] - 0.03); } }); }
       }
       // shoes: a little chunkier, flat soles on the floor
       for (const v of shoesV) { pos[v * 3] += N.getX(v) * 0.01; pos[v * 3 + 2] += N.getZ(v) * 0.012 + (N.getZ(v) > 0.5 ? 0.008 : 0); pos[v * 3 + 1] = Math.max(0.0, pos[v * 3 + 1] + N.getY(v) * 0.008); }

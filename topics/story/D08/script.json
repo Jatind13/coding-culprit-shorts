@@ -1,0 +1,59 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "Two withdrawals, same second. The bank loses money.",
+ "lines": [
+  {
+   "text": "Ravi and Maya share one bank account, with five hundred in it.",
+   "caps": "Ravi and Maya | share one bank | account | with five hundred | in it"
+  },
+  {
+   "text": "At the same second, he's at an ATM, and she's paying on her phone.",
+   "caps": "At the same | second | he's at an | ATM | and she's paying | on her phone"
+  },
+  {
+   "text": "His request reads the balance: five hundred. Hers reads it too: five hundred.",
+   "caps": "His request reads | the balance | five hundred | Hers reads it | too | five hundred"
+  },
+  {
+   "text": "He takes four hundred, and the bank writes one hundred.",
+   "caps": "He takes four | hundred | and the bank | writes one hundred"
+  },
+  {
+   "text": "Then her payment takes three hundred, and writes two hundred, right over his.",
+   "caps": "Then her payment | takes three hundred | and writes two | hundred | right over his"
+  },
+  {
+   "text": "Seven hundred just left the account. The balance says two hundred.",
+   "caps": "Seven hundred just | left the account | The balance says | two hundred"
+  },
+  {
+   "text": "His withdrawal vanished. Engineers call this a lost update.",
+   "caps": "His withdrawal vanished | Engineers call this | a lost update"
+  },
+  {
+   "text": "The fix is to lock the row. With select for update, her request has to wait.",
+   "caps": "The fix | is to lock | the row | With select for | update | her request has | to wait"
+  },
+  {
+   "text": "Now it reads one hundred, and her payment gets declined.",
+   "caps": "Now it reads | one hundred | and her payment | gets declined"
+  },
+  {
+   "text": "Without a lock, the last write wins, and the bank pays for it.",
+   "caps": "Without a lock | the last write | wins | and the bank | pays for it"
+  }
+ ],
+ "sources": [
+  "Aalto University, Databases course, 'Concurrency and isolation' (https://opencs.aalto.fi/en/courses/databases/part-8/3-concurrency-and-isolation): the lost-update problem, two transactions read the same balance, both write back, 'One increment was lost'.",
+  "YugabyteDB, 'SELECT FOR UPDATE in SQL' (https://www.yugabyte.com/key-concepts/select-for-update-in-sql-definition-and-examples/): 'The FOR UPDATE clause on the SELECT ensures no other transaction can touch account_id = 42 between the read and the write. Without it, a concurrent transaction could read the same balance ... leading to a lost update.'",
+  "Sam Owolabi, 'Pessimistic vs Optimistic Locking in PostgreSQL' (https://samowolabi.substack.com/p/optimistic-vs-pessimistic-locking): $500 balance, $400 and $300 withdrawals read the same balance; writes $100 and $200; 'B wins. $400 withdrawal lost.' Amounts here follow that example.",
+  "Story note: the characters and the scene are an illustrative scenario, not a real reported case."
+ ]
+}

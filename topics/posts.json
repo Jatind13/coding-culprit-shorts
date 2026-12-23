@@ -706,7 +706,7 @@
   ]
  },
  "D08": {
-  "title": "Two withdrawals, same millisecond: one vanishes 🏦 #shorts",
+  "title": "Two withdrawals, same second: one vanishes 🏦 #shorts",
   "summary": "Balance 500. Two requests both read 500, then write 100 and 200. 700 left the account, but the balance says 200. That's a lost update. Lock the row with SELECT FOR UPDATE so the second request waits, reads 100, and gets declined.",
   "tags": [
    "database",

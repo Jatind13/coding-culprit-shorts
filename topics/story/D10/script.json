@@ -1,0 +1,54 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "Passkeys: a login with no password to steal",
+ "lines": [
+  {
+   "text": "Ravi logs in with no password at all, so there's nothing to steal.",
+   "caps": "Ravi logs in | with no password | at all | so there's nothing | to steal"
+  },
+  {
+   "text": "When he made his passkey, his phone made two keys.",
+   "caps": "When he made | his passkey | his phone made | two keys"
+  },
+  {
+   "text": "The private key never leaves his phone.",
+   "caps": "The private key | never leaves his | phone"
+  },
+  {
+   "text": "The website only gets the public key, which can check his signature, but can't make one.",
+   "caps": "The website only | gets the public | key | which can check | his signature | but can't make | one"
+  },
+  {
+   "text": "To log in, the site sends him a random challenge.",
+   "caps": "To log in | the site sends | him a random | challenge"
+  },
+  {
+   "text": "He touches the sensor, and his phone signs it.",
+   "caps": "He touches | the sensor | and his phone | signs it"
+  },
+  {
+   "text": "The site checks the signature with his public key. It matches. He's in.",
+   "caps": "The site checks | the signature | with his public | key | It matches | He's in"
+  },
+  {
+   "text": "The twist: a passkey only works on the site it was made for, so a fake site gets nothing.",
+   "caps": "The twist | a passkey only | works on | the site it | was made for | so a fake | site gets nothing"
+  },
+  {
+   "text": "And a hacked server only leaks public keys, which can't log anyone in.",
+   "caps": "And a hacked | server only leaks | public keys | which can't log | anyone in"
+  }
+ ],
+ "sources": [
+  "FIDO Alliance, How FIDO works (https://fidoalliance.org/how-fido-works): 'the user's client device creates a new cryptographic key pair that is bound to the web service domain. The device retains the private key and registers the public key with the online service'; 'the user's device must prove possession of the private key by signing a challenge ... once the user verifies the sign-in locally on their device, via ... a biometric, local PIN'; passkeys are 'resistant to phishing'.",
+  "DEV, 'Passkeys explained simply' (https://dev.to/thomasbnt/passkeys-explained-simply-52jk): 'The private key never leaves your device'; 'The server stores only the public key, which is useless to an attacker'.",
+  "Story note: the characters and the scene are an illustrative scenario, not a real reported case."
+ ]
+}
