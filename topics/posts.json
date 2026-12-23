@@ -1,806 +1,820 @@
 {
-  "L01": {
-    "title": "What Is an API? Explained Simply",
-    "summary": "An API is a menu of requests one program may make to another. Your app sends a request, the server answers with structured data (usually JSON), and your app never sees how the server works inside.",
-    "tags": [
-      "api",
-      "backend",
-      "webdevelopment",
-      "programming",
-      "softwareengineering"
-    ]
-  },
-  "L02": {
-    "title": "REST vs GraphQL: Which One Should You Use?",
-    "summary": "REST gives fixed-shape responses from many endpoints, which causes over-fetching and under-fetching. GraphQL has one endpoint and you ask for the exact shape you want. Pick by who is asking.",
-    "tags": [
-      "graphql",
-      "rest",
-      "api",
-      "backend",
-      "webdevelopment"
-    ]
-  },
-  "L03": {
-    "title": "gRPC vs WebSocket vs Webhook: When to Use Which",
-    "summary": "A webhook is the other service calling your URL, a WebSocket keeps one connection open both ways, and gRPC lets services call each other's functions with typed binary messages. Pick by who is talking.",
-    "tags": [
-      "grpc",
-      "websocket",
-      "webhooks",
-      "systemdesign",
-      "backend"
-    ]
-  },
-  "L04": {
-    "title": "What Is MCP (Model Context Protocol)?",
-    "summary": "MCP replaces custom connectors between AI apps and tools with one shared standard: hosts, clients and servers that offer tools, resources and prompts. Build one server and every MCP app can use it.",
-    "tags": [
-      "mcp",
-      "ai",
-      "llm",
-      "softwareengineering",
-      "backend"
-    ]
-  },
-  "L05": {
-    "title": "Bloom Filter: Check a Billion Usernames Without the Database",
-    "summary": "A Bloom filter is a row of bits. Any zero bit means 'definitely not present'; all ones means 'probably present'. Use it as a cheap gatekeeper in front of the database, never as the source of truth.",
-    "tags": [
-      "bloomfilter",
-      "datastructures",
-      "systemdesign",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "L06": {
-    "title": "How Websites Spot a Typo in Your Card Number (Luhn Check)",
-    "summary": "The Luhn algorithm uses the last digit as a check digit, so a mistyped number is rejected before any bank call. It catches typos only; it never proves a card is real.",
-    "tags": [
-      "luhn",
-      "algorithms",
-      "payments",
-      "programming",
-      "softwareengineering"
-    ]
-  },
-  "L07": {
-    "title": "How OTP Expiry Actually Works",
-    "summary": "The server stores the code with a deadline (or a database TTL) and compares the time on use. Authenticator apps derive codes from a shared secret and the clock. Expiry is a stored deadline, not a running timer per code.",
-    "tags": [
-      "otp",
-      "authentication",
-      "websecurity",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "L08": {
-    "title": "Optimistic Locking: Two Users, One Seat, Same Millisecond",
-    "summary": "Both users read the seat at version 1. Each save says update only where the version is still 1, so the first wins and the second gets a conflict. Use it when clashes are rare, and take a real lock when they are not.",
-    "tags": [
-      "optimisticlocking",
-      "database",
-      "concurrency",
-      "systemdesign",
-      "backend"
-    ]
-  },
-  "L09": {
-    "title": "How Websites Store Passwords (and Why Argon2id)",
-    "summary": "A good site never stores your password. It stores a salted, slow hash, so a leak doesn't hand attackers the originals. Use Argon2id.",
-    "tags": [
-      "passwords",
-      "websecurity",
-      "hashing",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "L10": {
-    "title": "Why Is Kafka So Fast?",
-    "summary": "Kafka works with the disk and the OS instead of against them: append-only writes, batching, and skipping copies with the page cache and zero-copy sends.",
-    "tags": [
-      "kafka",
-      "systemdesign",
-      "backend",
-      "distributedsystems",
-      "softwareengineering"
-    ]
-  },
-  "T01": {
-    "title": "Why 0.1 + 0.2 ≠ 0.3 in JavaScript",
-    "summary": "Computers store numbers in binary, where 0.1 repeats forever, so the stored values are only approximate. The tiny error shows up when you add, and the fix is to compare with a tolerance (epsilon) instead of ===.",
-    "tags": [
-      "javascript",
-      "floatingpoint",
-      "programming",
-      "webdev",
-      "coding"
-    ]
-  },
-  "T02": {
-    "title": "Cache Stampede: when one expired key kills your database",
-    "summary": "A popular cache entry expires, every request misses at the same moment, and all of them rebuild it from the database at once. Here is why it happens and how to stop it.",
-    "tags": [
-      "caching",
-      "systemdesign",
-      "backend",
-      "softwareengineering",
-      "coding"
-    ]
-  },
-  "T03": {
-    "title": "Idempotency Keys: How Stripe Avoids Charging You Twice",
-    "summary": "Tap pay, the network times out, the app retries. An idempotency key lets the server recognise the retry and return the first result instead of charging again.",
-    "tags": [
-      "idempotency",
-      "systemdesign",
-      "backend",
-      "api",
-      "softwareengineering"
-    ]
-  },
-  "T04": {
-    "title": "Why a SQL Index Makes Queries Instant",
-    "summary": "Without an index the database scans every row. An index is a sorted tree, like a book's index, so it jumps straight to the match. The catch: indexes cost write speed and space.",
-    "tags": [
-      "sql",
-      "database",
-      "postgres",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "T05": {
-    "title": "JWT vs Session Cookie: What's the Real Difference?",
-    "summary": "Sessions keep your state on the server and give the browser an ID. A JWT carries signed proof in the token itself. The trade-off is revocation vs. statelessness.",
-    "tags": [
-      "jwt",
-      "authentication",
-      "websecurity",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "T06": {
-    "title": "CAP Theorem Explained in 60 Seconds",
-    "summary": "When the network between two servers breaks, a distributed store must choose between consistency and availability. That is the real meaning of CAP.",
-    "tags": [
-      "captheorem",
-      "distributedsystems",
-      "systemdesign",
-      "database",
-      "softwareengineering"
-    ]
-  },
-  "T07": {
-    "title": "Why Your API Shouldn't Send Emails Directly (Use a Queue)",
-    "summary": "Sending the welcome email before responding makes users wait. A message queue lets the server answer immediately while a worker does the slow job in the background.",
-    "tags": [
-      "messagequeue",
-      "systemdesign",
-      "backend",
-      "aws",
-      "softwareengineering"
-    ]
-  },
-  "T08": {
-    "title": "The N+1 Query Problem: 101 Queries for One Page",
-    "summary": "One query for a list, then one more query per item inside a loop. Lazy loading hides it, and your database pays for it. Here is how to spot and fix it.",
-    "tags": [
-      "nplusone",
-      "orm",
-      "database",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "T09": {
-    "title": "CORS Error? Your Server Isn't Broken",
-    "summary": "CORS is a rule the browser enforces, not the server. Here is why your API works in Postman but fails in the browser, and what the server must send to allow another origin.",
-    "tags": [
-      "cors",
-      "webdevelopment",
-      "javascript",
-      "api",
-      "frontend"
-    ]
-  },
-  "T10": {
-    "title": "Token Bucket: The Rate Limiter Behind Most APIs",
-    "summary": "A bucket holds a fixed number of tokens, refilled at a steady rate. Every request takes one. Empty bucket means the request is rejected, so one noisy client cannot slow everyone else.",
-    "tags": [
-      "ratelimiting",
-      "systemdesign",
-      "backend",
-      "api",
-      "softwareengineering"
-    ]
-  },
-  "T11": {
-    "title": "Docker vs Virtual Machine: Why Containers Start So Fast",
-    "summary": "A VM boots a whole operating system with its own kernel. A container is an isolated process sharing the host kernel, so there is nothing to boot.",
-    "tags": [
-      "docker",
-      "containers",
-      "devops",
-      "virtualmachine",
-      "softwareengineering"
-    ]
-  },
-  "T12": {
-    "title": "Exponential Backoff and Jitter: Stop Retry Storms",
-    "summary": "A thousand clients retry at once and knock the recovering server over again. Doubling the wait helps, and adding randomness (jitter) spreads the retries out.",
-    "tags": [
-      "backoff",
-      "distributedsystems",
-      "systemdesign",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "T13": {
-    "title": "How 'Login with Google' Works (OAuth 2.0)",
-    "summary": "The app never sees your Google password. It redirects you to Google, gets an authorization code, and exchanges it for a token. Here is the flow, and why PKCE matters.",
-    "tags": [
-      "oauth",
-      "authentication",
-      "websecurity",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "T14": {
-    "title": "Consistent Hashing: Add a Server Without Losing Your Cache",
-    "summary": "hash mod N remaps almost every key when N changes. Consistent hashing puts servers and keys on a ring so only nearby keys move.",
-    "tags": [
-      "consistenthashing",
-      "systemdesign",
-      "distributedsystems",
-      "caching",
-      "softwareengineering"
-    ]
-  },
-  "T15": {
-    "title": "Why Is Redis So Fast? (It Uses One Thread)",
-    "summary": "Redis serves every request on a single thread, and it's still fast: data lives in memory, requests run one by one, and multiplexing watches many connections. The catch: one slow command like KEYS makes everyone wait.",
-    "tags": [
-      "redis",
-      "systemdesign",
-      "backend",
-      "database",
-      "softwareengineering"
-    ]
-  },
-  "T16": {
-    "title": "Deadlock: Two Transactions, Who Wins?",
-    "summary": "Each transaction holds the row the other needs, so both wait forever. PostgreSQL detects the cycle and aborts one, and you can't predict which. Fix: lock rows in the same order, and retry.",
-    "tags": [
-      "deadlock",
-      "database",
-      "postgresql",
-      "concurrency",
-      "backend"
-    ]
-  },
-  "T17": {
-    "title": "Spot the Bug in 3 Seconds: SQL Injection",
-    "summary": "Gluing user input into a SQL string lets ' OR 1=1 turn data into code. The fix is a parameterized query, not hand escaping, and ORMs are not safe if you concatenate there too.",
-    "tags": [
-      "sqlinjection",
-      "websecurity",
-      "sql",
-      "backend",
-      "programming"
-    ]
-  },
-  "T18": {
-    "title": "Git Doesn't Store Diffs. Here's What It Stores",
-    "summary": "Every commit is a snapshot, unchanged files are links to what Git already has, and everything is named by a hash of its contents. Change one byte and Git knows.",
-    "tags": [
-      "git",
-      "github",
-      "programming",
-      "developer",
-      "softwareengineering"
-    ]
-  },
-  "T19": {
-    "title": "₹100 Left Your Account and Never Arrived. Where Is It?",
-    "summary": "A transfer is two steps. Crash between them without a transaction and the money vanishes. With BEGIN and COMMIT it's all or nothing, and committed data survives a crash.",
-    "tags": [
-      "acid",
-      "database",
-      "transactions",
-      "backend",
-      "softwareengineering"
-    ]
-  },
-  "T20": {
-    "title": "How Node.js Serves So Many Users on One Thread",
-    "summary": "Node never waits: network calls are non-blocking and slow file work goes to a worker pool, while the event loop moves on. The catch: one slow callback blocks everyone.",
-    "tags": [
-      "nodejs",
-      "javascript",
-      "eventloop",
-      "backend",
-      "webdevelopment"
-    ]
-  },
-  "T21": {
-    "title": "Café Wi-Fi: Can a Stranger Read Your Password?",
-    "summary": "Over HTTP, yes. Over HTTPS, the TLS handshake checks the certificate and creates session keys, so captured packets look like nonsense. HTTPS protects the trip, not how the site stores it.",
-    "tags": [
-      "https",
-      "websecurity",
-      "tls",
-      "cybersecurity",
-      "networking"
-    ]
-  },
-  "T22": {
-    "title": "Find 1 Key in a Million in 1 Step: Java HashMap",
-    "summary": "The hash code points straight to a bucket, so get and put are constant time. The map rebuilds at 75% full. The catch: keys with the same hash code pile into one bucket.",
-    "tags": [
-      "java",
-      "hashmap",
-      "datastructures",
-      "programming",
-      "softwareengineering"
-    ]
-  },
-  "T23": {
-    "title": "You Press Enter. How Many Round Trips Before the Page?",
-    "summary": "DNS, then a TCP handshake (one round trip), then TLS 1.3 (one more): two round trips before the browser can even send GET, three with TLS 1.2. Distance makes every trip cost.",
-    "tags": [
-      "networking",
-      "webdevelopment",
-      "dns",
-      "http",
-      "softwareengineering"
-    ]
-  },
-  "T24": {
-    "title": "Round Robin vs Least Connections: Which Server Gets It?",
-    "summary": "Round robin takes turns and ignores load. Least connections sends the request to the server with the fewest active connections. Neither helps with a dead server, so keep health checks on.",
-    "tags": [
-      "loadbalancing",
-      "nginx",
-      "systemdesign",
-      "devops",
-      "backend"
-    ]
-  },
-  "T25": {
-    "title": "Your App Crashes at 3 AM. Who Restarts It?",
-    "summary": "In Kubernetes, the kubelet restarts containers (restartPolicy Always) and liveness probes catch stuck apps. The catch: restarts back off 10s, 20s, 40s up to 5 minutes. That's CrashLoopBackOff.",
-    "tags": [
-      "kubernetes",
-      "devops",
-      "docker",
-      "cloud",
-      "softwareengineering"
-    ]
-  },
-  "T26": {
-    "title": "n² vs n log n at 1 Million Items: How Big Is the Gap?",
-    "summary": "A trillion steps versus twenty million, 50,000 times fewer. At an example billion steps per second, that's 17 minutes versus 20 ms. At 10 items the gap is tiny.",
-    "tags": [
-      "bigo",
-      "algorithms",
-      "dsa",
-      "programming",
-      "codinginterview"
-    ]
-  },
-  "T27": {
-    "title": "Why Your Site Is Slow Far Away (and How a CDN Fixes It)",
-    "summary": "Every round trip crosses the distance. A CDN keeps copies of your content near users and cuts origin requests. The catch: copies go stale until the TTL expires or you purge.",
-    "tags": [
-      "cdn",
-      "webperformance",
-      "caching",
-      "systemdesign",
-      "webdevelopment"
-    ]
-  },
-  "T28": {
-    "title": "How Search Finds One Word in a Billion Documents",
-    "summary": "It doesn't read them at search time. An inverted index maps each word to the documents that contain it, built ahead of time. The price: every new document must be indexed first.",
-    "tags": [
-      "search",
-      "invertedindex",
-      "datastructures",
-      "systemdesign",
-      "softwareengineering"
-    ]
-  },
-  "C01": {
-    "title": "What Is Caching? Why Your Slow Database Feels Instant",
-    "summary": "Every request to the database waits on slow storage. A cache keeps a copy in memory, about 80,000 times faster than one spinning-disk seek. The catch: copies go stale, so they get an expiry time, and when the cache fills up the least recently used item is evicted.",
-    "tags": [
-      "caching",
-      "systemdesign",
-      "backend",
-      "database",
-      "softwareengineering"
-    ]
-  },
-  "C02": {
-    "title": "How UPI Moves Your Money in Seconds (Your App Never Holds It)",
-    "summary": "Your UPI app never holds your money. NPCI runs the network between every app and every bank: your phone is proof one, your UPI PIN is proof two, your bank checks the PIN and debits you, and the shop's bank credits them. The catch: the PIN only ever sends money. If a request asks for your PIN to receive, reject it.",
-    "tags": [
-      "upi",
-      "fintech",
-      "systemdesign",
-      "india",
-      "softwareengineering"
-    ]
-  },
-  "C03": {
-    "title": "Why Netflix almost never buffers 🍿 #shorts",
-    "summary": "Netflix doesn't stream your show from across the world. Its Open Connect boxes sit inside your internet provider, filled with popular shows at night, so play is a short hop. The catch: the box only has what Netflix predicted you'd watch.",
-    "tags": [
-      "netflix",
-      "cdn",
-      "systemdesign",
-      "networking",
-      "softwareengineering",
-      "coding",
-      "tech",
-      "shorts"
-    ]
-  },
-  "C04": {
-    "title": "What 429 Too Many Requests really means ⏳ #shorts",
-    "summary": "A 429 isn't a bug in your code. The server counts your calls in a time window, and when you run out it bounces the rest. Read Retry-After, and if it's missing, wait and double the wait after every failure instead of retrying in a loop.",
-    "tags": [
-      "http",
-      "api",
-      "ratelimiting",
-      "backend",
-      "webdevelopment",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C05": {
-    "title": "How a site survives the 10 AM Tatkal rush 🚆 #shorts",
-    "summary": "When everyone hits book at the same second, big ticket sales put a virtual waiting room in front of the site: you get a place in line, and the room lets people in at a rate the servers can handle. The catch: it adds no seats, it only decides the order.",
-    "tags": [
-      "tatkal",
-      "irctc",
-      "systemdesign",
-      "backend",
-      "scalability",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C06": {
-    "title": "Where your WhatsApp message waits when they're offline 📱 #shorts",
-    "summary": "Send a message to a phone that's off and it waits on WhatsApp's servers, encrypted. One tick means the server has it; two ticks mean their phone does. Once delivered, the server copy is deleted, and an undelivered message is deleted after 30 days.",
-    "tags": [
-      "whatsapp",
-      "messaging",
-      "systemdesign",
-      "backend",
-      "distributedsystems",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C07": {
-    "title": "How Shazam knows the song in seconds 🎵 #shorts",
-    "summary": "Shazam never compares sound waves. It turns a few seconds of audio into a spectrogram, keeps only the loudest peaks (a star map), pairs them into hashes, and looks them up. The catch: many songs share hashes by chance, so the real match is where they line up at the same time offset.",
-    "tags": [
-      "shazam",
-      "algorithms",
-      "hashing",
-      "audio",
-      "computerscience",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C08": {
-    "title": "502 vs 504: what's actually different 🚦 #shorts",
-    "summary": "Both errors come from the gateway in front of your app (a proxy, load balancer or CDN). 502: the server behind it sent back an invalid answer. 504: nothing came back in time. Either way, the real problem is usually behind the gateway.",
-    "tags": [
-      "http",
-      "webdevelopment",
-      "backend",
-      "devops",
-      "nginx",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C09": {
-    "title": "How authenticator codes work with no internet 🔐 #shorts",
-    "summary": "Your authenticator app never receives the code. When you scan the QR, your phone and the site save the same secret; then both combine it with the current time in 30-second steps and hash it into the same short code. The catch: a code is valid for its whole window, so never type it into a site you don't trust.",
-    "tags": [
-      "2fa",
-      "totp",
-      "security",
-      "cybersecurity",
-      "authentication",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C10": {
-    "title": "Why Uber splits cities into hexagons ⬡ #shorts",
-    "summary": "Uber counts riders and drivers per hexagon cell to set surge pricing. Why hexagons? A square's neighbours sit at two distances (side vs corner); a hexagon's six neighbours are all the same distance away, and rings of them make a rough circle. The catch: a sphere can't be all hexagons, so every level of H3 hides 12 pentagons.",
-    "tags": [
-      "uber",
-      "systemdesign",
-      "geospatial",
-      "h3",
-      "datastructures",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C11": {
-    "title": "What 'Cannot read properties of undefined' really means 🐞 #shorts",
-    "summary": "JavaScript walks user.address.city one dot at a time. If address is missing, that step is undefined, and undefined has no properties, so reading city crashes. The name in the brackets is what it failed to read; the bug is one step to its left. ?. stops the crash but can hide the bug, so add a fallback.",
-    "tags": [
-      "javascript",
-      "debugging",
-      "webdevelopment",
-      "frontend",
-      "typescript",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C12": {
-    "title": "How your phone knows to show the airport Wi-Fi login ✈️ #shorts",
-    "summary": "When you join Wi-Fi, your phone quietly requests a test page (an empty 204 on Android, 'Success' on iPhone). An airport network grabs that request and answers with its login page instead, and that wrong answer is how your phone knows to open the sign-in. The catch: if the network blocks the test instead, there's no pop-up, just 'connected, no internet'.",
-    "tags": [
-      "networking",
-      "wifi",
-      "http",
-      "captiveportal",
-      "howthingswork",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C13": {
-    "title": "The most used database is already in your pocket 📱 #shorts",
-    "summary": "It's SQLite, in every Android phone, every iPhone and every major browser. There's no server: it's a small library inside your app that writes one ordinary file. The catch: only one writer at a time, so it's perfect on a device and a poor fit for a busy shared backend.",
-    "tags": [
-      "sqlite",
-      "database",
-      "sql",
-      "backend",
-      "mobiledev",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "C14": {
-    "title": "How Google Docs lets two people type at once ✍️ #shorts",
-    "summary": "Every keystroke in Google Docs is a tiny change like 'insert ! at position 11'. If your friend deletes the first word at the same moment, your change is transformed so 11 becomes 5. That's operational transformation, with a server keeping one ordered log of every change. The catch: your next edits wait until the server confirms the last one.",
-    "tags": [
-      "googledocs",
-      "systemdesign",
-      "distributedsystems",
-      "realtime",
-      "algorithms",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D01": {
-    "title": "Gmail's Undo Send never unsends anything 📧 #shorts",
-    "summary": "Gmail's Undo Send doesn't pull an email back. It holds it for 5 seconds by default (up to 30), and Undo just cancels before it ever leaves. Once it's gone, deleting your sent copy doesn't touch their inbox.",
-    "tags": [
-      "gmail",
-      "email",
-      "techexplained",
-      "howitworks",
-      "softwareengineering",
-      "coding",
-      "tech",
-      "shorts"
-    ]
-  },
-  "D02": {
-    "title": "Deleting a file doesn't delete it 🗑️ #shorts",
-    "summary": "Delete a file and your drive only removes its entry from the file map and marks the space free. The bytes stay until something overwrites them, which is how recovery tools work. The catch: SSDs with TRIM can wipe them much sooner.",
-    "tags": [
-      "computers",
-      "storage",
-      "ssd",
-      "techexplained",
-      "howitworks",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D03": {
-    "title": "You paid for 1 TB. Windows says 931 GB. Where did it go? 💾 #shorts",
-    "summary": "Nothing is missing. Drive makers count 1 GB as 1 billion bytes; Windows counts it as 2^30 (about 1.07 billion). The same trillion bytes divided by the bigger unit gives 931. The proper name for Windows' unit is gibibyte.",
-    "tags": [
-      "computers",
-      "storage",
-      "harddrive",
-      "techexplained",
-      "howitworks",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D04": {
-    "title": "How Google Maps knows a road is jammed 🚗 #shorts",
-    "summary": "With location on, phones running Google Maps send back anonymous bits of data about how fast they're moving. Thousands of slow phones on one road turn it red. Google says it combines the data and deletes each trip's start and end points.",
-    "tags": [
-      "googlemaps",
-      "traffic",
-      "crowdsourcing",
-      "techexplained",
-      "howitworks",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D05": {
-    "title": "'I'm not a robot': the click isn't the test 🤖 #shorts",
-    "summary": "Google's reCAPTCHA checkbox runs a risk analysis on your whole engagement: before, during and after the click. Confident you're human? One click. Not sure? You get the picture puzzle. Some sites now run it invisibly.",
-    "tags": [
-      "captcha",
-      "recaptcha",
-      "websecurity",
-      "techexplained",
-      "howitworks",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D06": {
-    "title": "How Find My finds a phone with no internet 📍 #shorts",
-    "summary": "A lost iPhone keeps sending tiny Bluetooth signals. Any Apple device passing by can pick one up and send the location to iCloud, end-to-end encrypted; Apple says even it can't see it. The catch: it needs Apple devices nearby.",
-    "tags": [
-      "iphone",
-      "findmy",
-      "bluetooth",
-      "techexplained",
-      "howitworks",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D07": {
-    "title": "Incognito doesn't hide you from your boss 🕵️ #shorts",
-    "summary": "Incognito only stops Chrome keeping your history and site data on your device. Google says your employer, school or internet provider may still see your activity, and any site you sign in to knows it's you.",
-    "tags": [
-      "incognito",
-      "privacy",
-      "chrome",
-      "techexplained",
-      "howitworks",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D08": {
-    "title": "Two withdrawals, same millisecond: one vanishes 🏦 #shorts",
-    "summary": "Balance 500. Two requests both read 500, then write 100 and 200. 700 left the account, but the balance says 200. That's a lost update. Lock the row with SELECT FOR UPDATE so the second request waits, reads 100, and gets declined.",
-    "tags": [
-      "database",
-      "sql",
-      "concurrency",
-      "backend",
-      "systemdesign",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D09": {
-    "title": "Why no website can tell you your password 🔐 #shorts",
-    "summary": "A good site never stores your password, only a one-way hash with a random salt per user. At login it hashes what you type and compares. So if a site can email you your old password, it was never hashing it.",
-    "tags": [
-      "passwords",
-      "hashing",
-      "cybersecurity",
-      "websecurity",
-      "backend",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D10": {
-    "title": "Passkeys: a login with nothing to steal 🔑 #shorts",
-    "summary": "A passkey is a key pair: the private key stays on your device, the site keeps the public key. To log in, your phone signs a challenge after your fingerprint or face. A fake site gets nothing, and a hacked server only leaks useless public keys.",
-    "tags": [
-      "passkeys",
-      "security",
-      "authentication",
-      "cybersecurity",
-      "webdev",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D11": {
-    "title": "How 7 characters name 3.5 trillion links 🔗 #shorts",
-    "summary": "A link shortener gives each link a number from a counter and writes it in base 62. 62^7 is about 3.5 trillion. The catch: a plain counter is guessable, so real systems scramble the number with a secret first.",
-    "tags": [
-      "systemdesign",
-      "urlshortener",
-      "interview",
-      "backend",
-      "algorithms",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D12": {
-    "title": "2 million phones on one server 📡 #shorts",
-    "summary": "In 2012 WhatsApp's engineers reported over 2 million connections on one server, running Erlang on FreeBSD. Most connections sit idle, so the hard part is holding them all; going from 200K to 2 million was mostly removing contention.",
-    "tags": [
-      "scalability",
-      "erlang",
-      "systemdesign",
-      "backend",
-      "distributedsystems",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  },
-  "D13": {
-    "title": "Git says detached HEAD. Your work isn't gone. Yet. 🌿 #shorts",
-    "summary": "Detached HEAD means HEAD points at a commit, not a branch. Commits you make there aren't held by any branch and get garbage collected after you switch away. Fix: git switch -c <name>. Already left? git reflog still remembers.",
-    "tags": [
-      "git",
-      "github",
-      "programming",
-      "developer",
-      "coding",
-      "softwareengineering",
-      "devtips",
-      "shorts"
-    ]
-  },
-  "D14": {
-    "title": "You tap your card. 4 parties say yes in seconds 💳 #shorts",
-    "summary": "Tap, and the shop's payment provider asks its bank (the acquirer), which goes through the card network to your bank (the issuer). Your bank checks the card, the funds and fraud, then approves. The catch: no money moves yet; it's only reserved.",
-    "tags": [
-      "payments",
-      "fintech",
-      "creditcard",
-      "systemdesign",
-      "backend",
-      "softwareengineering",
-      "coding",
-      "shorts"
-    ]
-  }
+ "L01": {
+  "title": "What Is an API? Explained Simply",
+  "summary": "An API is a menu of requests one program may make to another. Your app sends a request, the server answers with structured data (usually JSON), and your app never sees how the server works inside.",
+  "tags": [
+   "api",
+   "backend",
+   "webdevelopment",
+   "programming",
+   "softwareengineering"
+  ]
+ },
+ "L02": {
+  "title": "REST vs GraphQL: Which One Should You Use?",
+  "summary": "REST gives fixed-shape responses from many endpoints, which causes over-fetching and under-fetching. GraphQL has one endpoint and you ask for the exact shape you want. Pick by who is asking.",
+  "tags": [
+   "graphql",
+   "rest",
+   "api",
+   "backend",
+   "webdevelopment"
+  ]
+ },
+ "L03": {
+  "title": "gRPC vs WebSocket vs Webhook: When to Use Which",
+  "summary": "A webhook is the other service calling your URL, a WebSocket keeps one connection open both ways, and gRPC lets services call each other's functions with typed binary messages. Pick by who is talking.",
+  "tags": [
+   "grpc",
+   "websocket",
+   "webhooks",
+   "systemdesign",
+   "backend"
+  ]
+ },
+ "L04": {
+  "title": "What Is MCP (Model Context Protocol)?",
+  "summary": "MCP replaces custom connectors between AI apps and tools with one shared standard: hosts, clients and servers that offer tools, resources and prompts. Build one server and every MCP app can use it.",
+  "tags": [
+   "mcp",
+   "ai",
+   "llm",
+   "softwareengineering",
+   "backend"
+  ]
+ },
+ "L05": {
+  "title": "Bloom Filter: Check a Billion Usernames Without the Database",
+  "summary": "A Bloom filter is a row of bits. Any zero bit means 'definitely not present'; all ones means 'probably present'. Use it as a cheap gatekeeper in front of the database, never as the source of truth.",
+  "tags": [
+   "bloomfilter",
+   "datastructures",
+   "systemdesign",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "L06": {
+  "title": "How Websites Spot a Typo in Your Card Number (Luhn Check)",
+  "summary": "The Luhn algorithm uses the last digit as a check digit, so a mistyped number is rejected before any bank call. It catches typos only; it never proves a card is real.",
+  "tags": [
+   "luhn",
+   "algorithms",
+   "payments",
+   "programming",
+   "softwareengineering"
+  ]
+ },
+ "L07": {
+  "title": "How OTP Expiry Actually Works",
+  "summary": "The server stores the code with a deadline (or a database TTL) and compares the time on use. Authenticator apps derive codes from a shared secret and the clock. Expiry is a stored deadline, not a running timer per code.",
+  "tags": [
+   "otp",
+   "authentication",
+   "websecurity",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "L08": {
+  "title": "Optimistic Locking: Two Users, One Seat, Same Millisecond",
+  "summary": "Both users read the seat at version 1. Each save says update only where the version is still 1, so the first wins and the second gets a conflict. Use it when clashes are rare, and take a real lock when they are not.",
+  "tags": [
+   "optimisticlocking",
+   "database",
+   "concurrency",
+   "systemdesign",
+   "backend"
+  ]
+ },
+ "L09": {
+  "title": "How Websites Store Passwords (and Why Argon2id)",
+  "summary": "A good site never stores your password. It stores a salted, slow hash, so a leak doesn't hand attackers the originals. Use Argon2id.",
+  "tags": [
+   "passwords",
+   "websecurity",
+   "hashing",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "L10": {
+  "title": "Why Is Kafka So Fast?",
+  "summary": "Kafka works with the disk and the OS instead of against them: append-only writes, batching, and skipping copies with the page cache and zero-copy sends.",
+  "tags": [
+   "kafka",
+   "systemdesign",
+   "backend",
+   "distributedsystems",
+   "softwareengineering"
+  ]
+ },
+ "T01": {
+  "title": "Why 0.1 + 0.2 ≠ 0.3 in JavaScript",
+  "summary": "Computers store numbers in binary, where 0.1 repeats forever, so the stored values are only approximate. The tiny error shows up when you add, and the fix is to compare with a tolerance (epsilon) instead of ===.",
+  "tags": [
+   "javascript",
+   "floatingpoint",
+   "programming",
+   "webdev",
+   "coding"
+  ]
+ },
+ "T02": {
+  "title": "Cache Stampede: when one expired key kills your database",
+  "summary": "A popular cache entry expires, every request misses at the same moment, and all of them rebuild it from the database at once. Here is why it happens and how to stop it.",
+  "tags": [
+   "caching",
+   "systemdesign",
+   "backend",
+   "softwareengineering",
+   "coding"
+  ]
+ },
+ "T03": {
+  "title": "Idempotency Keys: How Stripe Avoids Charging You Twice",
+  "summary": "Tap pay, the network times out, the app retries. An idempotency key lets the server recognise the retry and return the first result instead of charging again.",
+  "tags": [
+   "idempotency",
+   "systemdesign",
+   "backend",
+   "api",
+   "softwareengineering"
+  ]
+ },
+ "T04": {
+  "title": "Why a SQL Index Makes Queries Instant",
+  "summary": "Without an index the database scans every row. An index is a sorted tree, like a book's index, so it jumps straight to the match. The catch: indexes cost write speed and space.",
+  "tags": [
+   "sql",
+   "database",
+   "postgres",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "T05": {
+  "title": "JWT vs Session Cookie: What's the Real Difference?",
+  "summary": "Sessions keep your state on the server and give the browser an ID. A JWT carries signed proof in the token itself. The trade-off is revocation vs. statelessness.",
+  "tags": [
+   "jwt",
+   "authentication",
+   "websecurity",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "T06": {
+  "title": "CAP Theorem Explained in 60 Seconds",
+  "summary": "When the network between two servers breaks, a distributed store must choose between consistency and availability. That is the real meaning of CAP.",
+  "tags": [
+   "captheorem",
+   "distributedsystems",
+   "systemdesign",
+   "database",
+   "softwareengineering"
+  ]
+ },
+ "T07": {
+  "title": "Why Your API Shouldn't Send Emails Directly (Use a Queue)",
+  "summary": "Sending the welcome email before responding makes users wait. A message queue lets the server answer immediately while a worker does the slow job in the background.",
+  "tags": [
+   "messagequeue",
+   "systemdesign",
+   "backend",
+   "aws",
+   "softwareengineering"
+  ]
+ },
+ "T08": {
+  "title": "The N+1 Query Problem: 101 Queries for One Page",
+  "summary": "One query for a list, then one more query per item inside a loop. Lazy loading hides it, and your database pays for it. Here is how to spot and fix it.",
+  "tags": [
+   "nplusone",
+   "orm",
+   "database",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "T09": {
+  "title": "CORS Error? Your Server Isn't Broken",
+  "summary": "CORS is a rule the browser enforces, not the server. Here is why your API works in Postman but fails in the browser, and what the server must send to allow another origin.",
+  "tags": [
+   "cors",
+   "webdevelopment",
+   "javascript",
+   "api",
+   "frontend"
+  ]
+ },
+ "T10": {
+  "title": "Token Bucket: The Rate Limiter Behind Most APIs",
+  "summary": "A bucket holds a fixed number of tokens, refilled at a steady rate. Every request takes one. Empty bucket means the request is rejected, so one noisy client cannot slow everyone else.",
+  "tags": [
+   "ratelimiting",
+   "systemdesign",
+   "backend",
+   "api",
+   "softwareengineering"
+  ]
+ },
+ "T11": {
+  "title": "Docker vs Virtual Machine: Why Containers Start So Fast",
+  "summary": "A VM boots a whole operating system with its own kernel. A container is an isolated process sharing the host kernel, so there is nothing to boot.",
+  "tags": [
+   "docker",
+   "containers",
+   "devops",
+   "virtualmachine",
+   "softwareengineering"
+  ]
+ },
+ "T12": {
+  "title": "Exponential Backoff and Jitter: Stop Retry Storms",
+  "summary": "A thousand clients retry at once and knock the recovering server over again. Doubling the wait helps, and adding randomness (jitter) spreads the retries out.",
+  "tags": [
+   "backoff",
+   "distributedsystems",
+   "systemdesign",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "T13": {
+  "title": "How 'Login with Google' Works (OAuth 2.0)",
+  "summary": "The app never sees your Google password. It redirects you to Google, gets an authorization code, and exchanges it for a token. Here is the flow, and why PKCE matters.",
+  "tags": [
+   "oauth",
+   "authentication",
+   "websecurity",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "T14": {
+  "title": "Consistent Hashing: Add a Server Without Losing Your Cache",
+  "summary": "hash mod N remaps almost every key when N changes. Consistent hashing puts servers and keys on a ring so only nearby keys move.",
+  "tags": [
+   "consistenthashing",
+   "systemdesign",
+   "distributedsystems",
+   "caching",
+   "softwareengineering"
+  ]
+ },
+ "T15": {
+  "title": "Why Is Redis So Fast? (It Uses One Thread)",
+  "summary": "Redis serves every request on a single thread, and it's still fast: data lives in memory, requests run one by one, and multiplexing watches many connections. The catch: one slow command like KEYS makes everyone wait.",
+  "tags": [
+   "redis",
+   "systemdesign",
+   "backend",
+   "database",
+   "softwareengineering"
+  ]
+ },
+ "T16": {
+  "title": "Deadlock: Two Transactions, Who Wins?",
+  "summary": "Each transaction holds the row the other needs, so both wait forever. PostgreSQL detects the cycle and aborts one, and you can't predict which. Fix: lock rows in the same order, and retry.",
+  "tags": [
+   "deadlock",
+   "database",
+   "postgresql",
+   "concurrency",
+   "backend"
+  ]
+ },
+ "T17": {
+  "title": "Spot the Bug in 3 Seconds: SQL Injection",
+  "summary": "Gluing user input into a SQL string lets ' OR 1=1 turn data into code. The fix is a parameterized query, not hand escaping, and ORMs are not safe if you concatenate there too.",
+  "tags": [
+   "sqlinjection",
+   "websecurity",
+   "sql",
+   "backend",
+   "programming"
+  ]
+ },
+ "T18": {
+  "title": "Git Doesn't Store Diffs. Here's What It Stores",
+  "summary": "Every commit is a snapshot, unchanged files are links to what Git already has, and everything is named by a hash of its contents. Change one byte and Git knows.",
+  "tags": [
+   "git",
+   "github",
+   "programming",
+   "developer",
+   "softwareengineering"
+  ]
+ },
+ "T19": {
+  "title": "₹100 Left Your Account and Never Arrived. Where Is It?",
+  "summary": "A transfer is two steps. Crash between them without a transaction and the money vanishes. With BEGIN and COMMIT it's all or nothing, and committed data survives a crash.",
+  "tags": [
+   "acid",
+   "database",
+   "transactions",
+   "backend",
+   "softwareengineering"
+  ]
+ },
+ "T20": {
+  "title": "How Node.js Serves So Many Users on One Thread",
+  "summary": "Node never waits: network calls are non-blocking and slow file work goes to a worker pool, while the event loop moves on. The catch: one slow callback blocks everyone.",
+  "tags": [
+   "nodejs",
+   "javascript",
+   "eventloop",
+   "backend",
+   "webdevelopment"
+  ]
+ },
+ "T21": {
+  "title": "Café Wi-Fi: Can a Stranger Read Your Password?",
+  "summary": "Over HTTP, yes. Over HTTPS, the TLS handshake checks the certificate and creates session keys, so captured packets look like nonsense. HTTPS protects the trip, not how the site stores it.",
+  "tags": [
+   "https",
+   "websecurity",
+   "tls",
+   "cybersecurity",
+   "networking"
+  ]
+ },
+ "T22": {
+  "title": "Find 1 Key in a Million in 1 Step: Java HashMap",
+  "summary": "The hash code points straight to a bucket, so get and put are constant time. The map rebuilds at 75% full. The catch: keys with the same hash code pile into one bucket.",
+  "tags": [
+   "java",
+   "hashmap",
+   "datastructures",
+   "programming",
+   "softwareengineering"
+  ]
+ },
+ "T23": {
+  "title": "You Press Enter. How Many Round Trips Before the Page?",
+  "summary": "DNS, then a TCP handshake (one round trip), then TLS 1.3 (one more): two round trips before the browser can even send GET, three with TLS 1.2. Distance makes every trip cost.",
+  "tags": [
+   "networking",
+   "webdevelopment",
+   "dns",
+   "http",
+   "softwareengineering"
+  ]
+ },
+ "T24": {
+  "title": "Round Robin vs Least Connections: Which Server Gets It?",
+  "summary": "Round robin takes turns and ignores load. Least connections sends the request to the server with the fewest active connections. Neither helps with a dead server, so keep health checks on.",
+  "tags": [
+   "loadbalancing",
+   "nginx",
+   "systemdesign",
+   "devops",
+   "backend"
+  ]
+ },
+ "T25": {
+  "title": "Your App Crashes at 3 AM. Who Restarts It?",
+  "summary": "In Kubernetes, the kubelet restarts containers (restartPolicy Always) and liveness probes catch stuck apps. The catch: restarts back off 10s, 20s, 40s up to 5 minutes. That's CrashLoopBackOff.",
+  "tags": [
+   "kubernetes",
+   "devops",
+   "docker",
+   "cloud",
+   "softwareengineering"
+  ]
+ },
+ "T26": {
+  "title": "n² vs n log n at 1 Million Items: How Big Is the Gap?",
+  "summary": "A trillion steps versus twenty million, 50,000 times fewer. At an example billion steps per second, that's 17 minutes versus 20 ms. At 10 items the gap is tiny.",
+  "tags": [
+   "bigo",
+   "algorithms",
+   "dsa",
+   "programming",
+   "codinginterview"
+  ]
+ },
+ "T27": {
+  "title": "Why Your Site Is Slow Far Away (and How a CDN Fixes It)",
+  "summary": "Every round trip crosses the distance. A CDN keeps copies of your content near users and cuts origin requests. The catch: copies go stale until the TTL expires or you purge.",
+  "tags": [
+   "cdn",
+   "webperformance",
+   "caching",
+   "systemdesign",
+   "webdevelopment"
+  ]
+ },
+ "T28": {
+  "title": "How Search Finds One Word in a Billion Documents",
+  "summary": "It doesn't read them at search time. An inverted index maps each word to the documents that contain it, built ahead of time. The price: every new document must be indexed first.",
+  "tags": [
+   "search",
+   "invertedindex",
+   "datastructures",
+   "systemdesign",
+   "softwareengineering"
+  ]
+ },
+ "C01": {
+  "title": "What Is Caching? Why Your Slow Database Feels Instant",
+  "summary": "Every request to the database waits on slow storage. A cache keeps a copy in memory, about 80,000 times faster than one spinning-disk seek. The catch: copies go stale, so they get an expiry time, and when the cache fills up the least recently used item is evicted.",
+  "tags": [
+   "caching",
+   "systemdesign",
+   "backend",
+   "database",
+   "softwareengineering"
+  ]
+ },
+ "C02": {
+  "title": "How UPI Moves Your Money in Seconds (Your App Never Holds It)",
+  "summary": "Your UPI app never holds your money. NPCI runs the network between every app and every bank: your phone is proof one, your UPI PIN is proof two, your bank checks the PIN and debits you, and the shop's bank credits them. The catch: the PIN only ever sends money. If a request asks for your PIN to receive, reject it.",
+  "tags": [
+   "upi",
+   "fintech",
+   "systemdesign",
+   "india",
+   "softwareengineering"
+  ]
+ },
+ "C03": {
+  "title": "Why Netflix almost never buffers 🍿 #shorts",
+  "summary": "Netflix doesn't stream your show from across the world. Its Open Connect boxes sit inside your internet provider, filled with popular shows at night, so play is a short hop. The catch: the box only has what Netflix predicted you'd watch.",
+  "tags": [
+   "netflix",
+   "cdn",
+   "systemdesign",
+   "networking",
+   "softwareengineering",
+   "coding",
+   "tech",
+   "shorts"
+  ]
+ },
+ "C04": {
+  "title": "What 429 Too Many Requests really means ⏳ #shorts",
+  "summary": "A 429 isn't a bug in your code. The server counts your calls in a time window, and when you run out it bounces the rest. Read Retry-After, and if it's missing, wait and double the wait after every failure instead of retrying in a loop.",
+  "tags": [
+   "http",
+   "api",
+   "ratelimiting",
+   "backend",
+   "webdevelopment",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C05": {
+  "title": "How a site survives the 10 AM Tatkal rush 🚆 #shorts",
+  "summary": "When everyone hits book at the same second, big ticket sales put a virtual waiting room in front of the site: you get a place in line, and the room lets people in at a rate the servers can handle. The catch: it adds no seats, it only decides the order.",
+  "tags": [
+   "tatkal",
+   "irctc",
+   "systemdesign",
+   "backend",
+   "scalability",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C06": {
+  "title": "Where your WhatsApp message waits when they're offline 📱 #shorts",
+  "summary": "Send a message to a phone that's off and it waits on WhatsApp's servers, encrypted. One tick means the server has it; two ticks mean their phone does. Once delivered, the server copy is deleted, and an undelivered message is deleted after 30 days.",
+  "tags": [
+   "whatsapp",
+   "messaging",
+   "systemdesign",
+   "backend",
+   "distributedsystems",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C07": {
+  "title": "How Shazam knows the song in seconds 🎵 #shorts",
+  "summary": "Shazam never compares sound waves. It turns a few seconds of audio into a spectrogram, keeps only the loudest peaks (a star map), pairs them into hashes, and looks them up. The catch: many songs share hashes by chance, so the real match is where they line up at the same time offset.",
+  "tags": [
+   "shazam",
+   "algorithms",
+   "hashing",
+   "audio",
+   "computerscience",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C08": {
+  "title": "502 vs 504: what's actually different 🚦 #shorts",
+  "summary": "Both errors come from the gateway in front of your app (a proxy, load balancer or CDN). 502: the server behind it sent back an invalid answer. 504: nothing came back in time. Either way, the real problem is usually behind the gateway.",
+  "tags": [
+   "http",
+   "webdevelopment",
+   "backend",
+   "devops",
+   "nginx",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C09": {
+  "title": "How authenticator codes work with no internet 🔐 #shorts",
+  "summary": "Your authenticator app never receives the code. When you scan the QR, your phone and the site save the same secret; then both combine it with the current time in 30-second steps and hash it into the same short code. The catch: a code is valid for its whole window, so never type it into a site you don't trust.",
+  "tags": [
+   "2fa",
+   "totp",
+   "security",
+   "cybersecurity",
+   "authentication",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C10": {
+  "title": "Why Uber splits cities into hexagons ⬡ #shorts",
+  "summary": "Uber counts riders and drivers per hexagon cell to set surge pricing. Why hexagons? A square's neighbours sit at two distances (side vs corner); a hexagon's six neighbours are all the same distance away, and rings of them make a rough circle. The catch: a sphere can't be all hexagons, so every level of H3 hides 12 pentagons.",
+  "tags": [
+   "uber",
+   "systemdesign",
+   "geospatial",
+   "h3",
+   "datastructures",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C11": {
+  "title": "What 'Cannot read properties of undefined' really means 🐞 #shorts",
+  "summary": "JavaScript walks user.address.city one dot at a time. If address is missing, that step is undefined, and undefined has no properties, so reading city crashes. The name in the brackets is what it failed to read; the bug is one step to its left. ?. stops the crash but can hide the bug, so add a fallback.",
+  "tags": [
+   "javascript",
+   "debugging",
+   "webdevelopment",
+   "frontend",
+   "typescript",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C12": {
+  "title": "How your phone knows to show the airport Wi-Fi login ✈️ #shorts",
+  "summary": "When you join Wi-Fi, your phone quietly requests a test page (an empty 204 on Android, 'Success' on iPhone). An airport network grabs that request and answers with its login page instead, and that wrong answer is how your phone knows to open the sign-in. The catch: if the network blocks the test instead, there's no pop-up, just 'connected, no internet'.",
+  "tags": [
+   "networking",
+   "wifi",
+   "http",
+   "captiveportal",
+   "howthingswork",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C13": {
+  "title": "The most used database is already in your pocket 📱 #shorts",
+  "summary": "It's SQLite, in every Android phone, every iPhone and every major browser. There's no server: it's a small library inside your app that writes one ordinary file. The catch: only one writer at a time, so it's perfect on a device and a poor fit for a busy shared backend.",
+  "tags": [
+   "sqlite",
+   "database",
+   "sql",
+   "backend",
+   "mobiledev",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "C14": {
+  "title": "How Google Docs lets two people type at once ✍️ #shorts",
+  "summary": "Every keystroke in Google Docs is a tiny change like 'insert ! at position 11'. If your friend deletes the first word at the same moment, your change is transformed so 11 becomes 5. That's operational transformation, with a server keeping one ordered log of every change. The catch: your next edits wait until the server confirms the last one.",
+  "tags": [
+   "googledocs",
+   "systemdesign",
+   "distributedsystems",
+   "realtime",
+   "algorithms",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D01": {
+  "title": "Gmail's Undo Send never unsends anything 📧 #shorts",
+  "summary": "Gmail's Undo Send doesn't pull an email back. It holds it for 5 seconds by default (up to 30), and Undo just cancels before it ever leaves. Once it's gone, deleting your sent copy doesn't touch their inbox.",
+  "tags": [
+   "gmail",
+   "email",
+   "techexplained",
+   "howitworks",
+   "softwareengineering",
+   "coding",
+   "tech",
+   "shorts"
+  ]
+ },
+ "D02": {
+  "title": "Deleting a file doesn't delete it 🗑️ #shorts",
+  "summary": "Delete a file and your drive only removes its entry from the file map and marks the space free. The bytes stay until something overwrites them, which is how recovery tools work. The catch: SSDs with TRIM can wipe them much sooner.",
+  "tags": [
+   "computers",
+   "storage",
+   "ssd",
+   "techexplained",
+   "howitworks",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D03": {
+  "title": "You paid for 1 TB. Windows says 931 GB. Where did it go? 💾 #shorts",
+  "summary": "Nothing is missing. Drive makers count 1 GB as 1 billion bytes; Windows counts it as 2^30 (about 1.07 billion). The same trillion bytes divided by the bigger unit gives 931. The proper name for Windows' unit is gibibyte.",
+  "tags": [
+   "computers",
+   "storage",
+   "harddrive",
+   "techexplained",
+   "howitworks",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D04": {
+  "title": "How Google Maps knows a road is jammed 🚗 #shorts",
+  "summary": "With location on, phones running Google Maps send back anonymous bits of data about how fast they're moving. Thousands of slow phones on one road turn it red. Google says it combines the data and deletes each trip's start and end points.",
+  "tags": [
+   "googlemaps",
+   "traffic",
+   "crowdsourcing",
+   "techexplained",
+   "howitworks",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D05": {
+  "title": "'I'm not a robot': the click isn't the test 🤖 #shorts",
+  "summary": "Google's reCAPTCHA checkbox runs a risk analysis on your whole engagement: before, during and after the click. Confident you're human? One click. Not sure? You get the picture puzzle. Some sites now run it invisibly.",
+  "tags": [
+   "captcha",
+   "recaptcha",
+   "websecurity",
+   "techexplained",
+   "howitworks",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D06": {
+  "title": "How Find My finds a phone with no internet 📍 #shorts",
+  "summary": "A lost iPhone keeps sending tiny Bluetooth signals. Any Apple device passing by can pick one up and send the location to iCloud, end-to-end encrypted; Apple says even it can't see it. The catch: it needs Apple devices nearby.",
+  "tags": [
+   "iphone",
+   "findmy",
+   "bluetooth",
+   "techexplained",
+   "howitworks",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D07": {
+  "title": "Incognito doesn't hide you from your boss 🕵️ #shorts",
+  "summary": "Incognito only stops Chrome keeping your history and site data on your device. Google says your employer, school or internet provider may still see your activity, and any site you sign in to knows it's you.",
+  "tags": [
+   "incognito",
+   "privacy",
+   "chrome",
+   "techexplained",
+   "howitworks",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D08": {
+  "title": "Two withdrawals, same millisecond: one vanishes 🏦 #shorts",
+  "summary": "Balance 500. Two requests both read 500, then write 100 and 200. 700 left the account, but the balance says 200. That's a lost update. Lock the row with SELECT FOR UPDATE so the second request waits, reads 100, and gets declined.",
+  "tags": [
+   "database",
+   "sql",
+   "concurrency",
+   "backend",
+   "systemdesign",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D09": {
+  "title": "Why no website can tell you your password 🔐 #shorts",
+  "summary": "A good site never stores your password, only a one-way hash with a random salt per user. At login it hashes what you type and compares. So if a site can email you your old password, it was never hashing it.",
+  "tags": [
+   "passwords",
+   "hashing",
+   "cybersecurity",
+   "websecurity",
+   "backend",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D10": {
+  "title": "Passkeys: a login with nothing to steal 🔑 #shorts",
+  "summary": "A passkey is a key pair: the private key stays on your device, the site keeps the public key. To log in, your phone signs a challenge after your fingerprint or face. A fake site gets nothing, and a hacked server only leaks useless public keys.",
+  "tags": [
+   "passkeys",
+   "security",
+   "authentication",
+   "cybersecurity",
+   "webdev",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D11": {
+  "title": "How 7 characters name 3.5 trillion links 🔗 #shorts",
+  "summary": "A link shortener gives each link a number from a counter and writes it in base 62. 62^7 is about 3.5 trillion. The catch: a plain counter is guessable, so real systems scramble the number with a secret first.",
+  "tags": [
+   "systemdesign",
+   "urlshortener",
+   "interview",
+   "backend",
+   "algorithms",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D12": {
+  "title": "2 million phones on one server 📡 #shorts",
+  "summary": "In 2012 WhatsApp's engineers reported over 2 million connections on one server, running Erlang on FreeBSD. Most connections sit idle, so the hard part is holding them all; going from 200K to 2 million was mostly removing contention.",
+  "tags": [
+   "scalability",
+   "erlang",
+   "systemdesign",
+   "backend",
+   "distributedsystems",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "D13": {
+  "title": "Git says detached HEAD. Your work isn't gone. Yet. 🌿 #shorts",
+  "summary": "Detached HEAD means HEAD points at a commit, not a branch. Commits you make there aren't held by any branch and get garbage collected after you switch away. Fix: git switch -c <name>. Already left? git reflog still remembers.",
+  "tags": [
+   "git",
+   "github",
+   "programming",
+   "developer",
+   "coding",
+   "softwareengineering",
+   "devtips",
+   "shorts"
+  ]
+ },
+ "D14": {
+  "title": "You tap your card. 4 parties say yes in seconds 💳 #shorts",
+  "summary": "Tap, and the shop's payment provider asks its bank (the acquirer), which goes through the card network to your bank (the issuer). Your bank checks the card, the funds and fraud, then approves. The catch: no money moves yet; it's only reserved.",
+  "tags": [
+   "payments",
+   "fintech",
+   "creditcard",
+   "systemdesign",
+   "backend",
+   "softwareengineering",
+   "coding",
+   "shorts"
+  ]
+ },
+ "E01": {
+  "title": "Her bag was lost. A stranger found it without knowing 🧳 #shorts",
+  "summary": "An AirTag has no GPS and no internet. It just whispers a Bluetooth signal. Any nearby iPhone adds its own location, locks it with the owner's key and sends it to Apple, who can't read it. Only the owner's phone can unlock it. The stranger never knows he helped.",
+  "tags": [
+   "airtag",
+   "apple",
+   "bluetooth",
+   "encryption",
+   "privacy",
+   "tech",
+   "softwareengineering",
+   "shorts"
+  ]
+ }
 }

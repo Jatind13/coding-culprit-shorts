@@ -1,14 +1,14 @@
 #!/bin/bash
-# Blueprint 3D path of make_short.sh: topics/3d/<ID>/{script.json,shots.js} → out/<ID>/ (MP4 + cover + review sheet + post text)
+# 3D path of make_short.sh: topics/3d/<ID>/ (Blueprint 3D, engine3d) or topics/story/<ID>/ (Story 3D, engine-story; ENGINE/TOPICS set by make_short.sh) → out/<ID>/ (MP4 + cover + review sheet + post text)
 # GPU=1 renders with the machine's graphics card (a self-hosted runner / your own computer); without it the 3D runs on
 # the CPU (SwiftShader), about 1.5-2 s a frame on a free GitHub runner: ~40-50 min for a 50 s Short.
 # FPS=6 makes a fast low-frame-rate test render (pipeline check only, not for posting).
 set -e
-ID="$1"; HERE="$(cd "$(dirname "$0")/.." && pwd)"; T="$HERE/topics/3d/$ID"; B="$HERE/build/$ID"; OUT="$HERE/out/$ID"
+ID="$1"; HERE="$(cd "$(dirname "$0")/.." && pwd)"; T="$HERE/topics/${TOPICS:-3d}/$ID"; B="$HERE/build/$ID"; OUT="$HERE/out/$ID"
 PY="${PYTHON:-python3}"
 [ -z "$GPU" ] && export SOFTWARE_GL=1
 export QS="${QS:-&res=0.75}"
-mkdir -p "$OUT"; rm -rf "$B"; cp -r "$HERE/engine3d" "$B"; cp "$T/script.json" "$B/script.json"; cp "$T/shots.js" "$B/src/shots.js"; mkdir -p "$B/data" "$B/review"
+mkdir -p "$OUT"; rm -rf "$B"; cp -r "$HERE/${ENGINE:-engine3d}" "$B"; cp "$T/script.json" "$B/script.json"; cp "$T/shots.js" "$B/src/shots.js"; mkdir -p "$B/data" "$B/review"
 cd "$B"
 $PY "$HERE/scripts/voice.py" . | tail -1
 $PY "$HERE/scripts/words.py" . | tail -1

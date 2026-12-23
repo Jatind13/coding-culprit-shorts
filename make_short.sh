@@ -5,9 +5,11 @@ set -e
 ID="$1"; HERE="$(cd "$(dirname "$0")" && pwd)"; LEG="$HERE/topics/legacy/$ID"; SPEC="$HERE/topics/specs/$ID.json"; [ -f "$LEG/script.json" ] && SPEC="$LEG/script.json"; B="$HERE/build/$ID"; OUT="$HERE/out/$ID"
 PY="${PYTHON:-python3}"
 THREE_D="$HERE/topics/3d/$ID"; [ -f "$THREE_D/script.json" ] && SPEC="$THREE_D/script.json"
-[ -f "$SPEC" ] || { echo "usage: ./make_short.sh <topic id>   (needs topics/specs/<id>.json, topics/legacy/<id>/ or topics/3d/<id>/)"; exit 2; }
+STORY="$HERE/topics/story/$ID"; [ -f "$STORY/script.json" ] && SPEC="$STORY/script.json"
+[ -f "$SPEC" ] || { echo "usage: ./make_short.sh <topic id>   (needs topics/specs/<id>.json, topics/legacy/<id>/, topics/3d/<id>/ or topics/story/<id>/)"; exit 2; }
 if [ -z "$CHROME" ]; then for c in google-chrome google-chrome-stable chromium chromium-browser; do command -v $c >/dev/null && export CHROME="$(command -v $c)" && break; done; fi
 mkdir -p "$HERE/build" "$OUT"; rm -rf "$B"
+if [ -f "$STORY/script.json" ]; then ENGINE=engine-story TOPICS=story exec "$HERE/scripts/make_3d.sh" "$ID"; fi
 if [ -f "$THREE_D/script.json" ]; then exec "$HERE/scripts/make_3d.sh" "$ID"; fi
 cp -r "$HERE/engine" "$B"; cp "$SPEC" "$B/script.json"; [ -f "$LEG/shots.js" ] && cp "$LEG/shots.js" "$B/src/shots.js"; mkdir -p "$B/data" "$B/review"
 cd "$B"

@@ -1,0 +1,61 @@
+{
+ "handle": "@CodingCulprit",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "story3d",
+ "title": "Her bag was lost. A stranger found it without knowing.",
+ "lines": [
+  {
+   "text": "Her suitcase got lost in another city.",
+   "caps": "Her suitcase | got lost | in another city"
+  },
+  {
+   "text": "But she watched it move on a map, from her sofa.",
+   "caps": "But she watched it | move on a map | from her sofa"
+  },
+  {
+   "text": "Inside the bag was an AirTag. No GPS. No internet. No SIM.",
+   "caps": "Inside the bag | was an AirTag | No GPS | No internet | No SIM"
+  },
+  {
+   "text": "So how does it know where it is? It doesn't.",
+   "caps": "So how does it know | where it is? | It doesn't"
+  },
+  {
+   "text": "It just whispers a tiny Bluetooth signal, again and again.",
+   "caps": "It just whispers | a tiny | Bluetooth signal | again and again"
+  },
+  {
+   "text": "Then a cleaner walks past, with an iPhone in his pocket.",
+   "caps": "Then a cleaner | walks past | with an iPhone | in his pocket"
+  },
+  {
+   "text": "His phone hears the whisper, adds its own location, and locks it with a key only she has.",
+   "caps": "His phone | hears the whisper | adds its own | location | and locks it | with a key | only she has"
+  },
+  {
+   "text": "It sends that to Apple, and Apple can't open it either.",
+   "caps": "It sends that | to Apple | and Apple | can't open it | either"
+  },
+  {
+   "text": "Her phone holds the key. It unlocks the message, and the bag appears on the map.",
+   "caps": "Her phone | holds the key | It unlocks | the message | and the bag | appears on the map"
+  },
+  {
+   "text": "And the cleaner? He never even knew he helped.",
+   "caps": "And the cleaner? | He never | even knew | he helped"
+  }
+ ],
+ "sources": [
+  "Apple Platform Security, Find My security (https://support.apple.com/guide/security/sec6cbc80fd0/web): 'Find My works offline by sending out short range Bluetooth signals from the missing device that can be detected by other Apple devices in use nearby. Those nearby devices then relay the detected location of the missing device to iCloud.'",
+  "Apple Platform Security, Locating missing devices (https://support.apple.com/guide/security/sece994d0126/web): finder devices read the current broadcast key Pi; 'Using an ECIES construction and the public key Pi from the broadcast, the finder devices encrypt their current location information and relay it to Apple'; 'Apple never has the decryption key, so Apple can't read the location encrypted by the finder'; the owner can 'decrypt the encrypted location'.",
+  "Apple, Find My & Privacy (https://www.apple.com/legal/privacy/data/en/find-my/): a participating device 'can both be located by the network and anonymously help locate other missing devices'; 'Apple cannot see the location of any offline device or reporting device.'",
+  "Wikipedia, AirTag (https://en.wikipedia.org/wiki/AirTag): 'AirTags are not satellite navigation devices' (no GPS).",
+  "9to5Mac, iOS 13 Find My (https://9to5mac.com/2019/06/05/ios-13-macos-catalina-find-my/): each device 'emits a constantly changing key that nearby Apple devices use to encrypt and upload your geolocation data, such that only the other Apple device you own possesses the key to decrypt those locations.'",
+  "Story note: the lost suitcase, the owner and the cleaner are an illustrative scenario, not a real reported case."
+ ]
+}

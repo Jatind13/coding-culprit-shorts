@@ -6,7 +6,7 @@ posts = json.load(open(root / "topics/posts.json", encoding="utf-8"))
 if ID not in posts:
     sys.exit(f"POST FAILED: no entry for {ID} in topics/posts.json")
 p = posts[ID]
-cands = [root / f"topics/3d/{ID}/script.json", root / f"topics/legacy/{ID}/script.json", root / f"topics/specs/{ID}.json"]
+cands = [root / f"topics/story/{ID}/script.json", root / f"topics/3d/{ID}/script.json", root / f"topics/legacy/{ID}/script.json", root / f"topics/specs/{ID}.json"]
 spec = json.load(open(next(c for c in cands if c.exists()), encoding="utf-8"))
 urls = []
 for s in spec.get("sources", []):
