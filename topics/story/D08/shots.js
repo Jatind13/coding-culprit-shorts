@@ -39,7 +39,7 @@ export function buildShots(E, cam) {
     ravi.pose(ravi.withFace({ shL: [8, 0, 6], elL: 15, handL: 'relaxed', spine: [6, 0, 0], head: [16, 0, 0], look: [0, 10] }, face)); ravi.life(t, 0.6);
     A.atm.group.updateMatrixWorld(true);
     if (act === 'type') { const p = A.atm.group.localToWorld(A.atm.padPos.clone()).add(V3(0.03 * Math.sin(t * 5), 0.03 + 0.012 * Math.max(0, Math.sin(t * 13)), 0.02)); ravi.reach('R', p, { n: V3(0, -0.6, 0.8).normalize(), f: V3(0, 0.2, -1).normalize() }); }
-    if (act === 'grab') { const p = A.atm.group.localToWorld(A.atm.slotPos.clone()).add(V3(0.02, 0.02, 0.05)); ravi.reach('R', p, { n: V3(0, 0, 1), f: V3(0, -0.2, -1).normalize() }); }
+    if (act === 'grab') { const p = A.atm.group.localToWorld(A.atm.slotPos.clone()).add(V3(0.02, -0.01, 0.12)); ravi.reach('R', p, { n: V3(0, 1, 0), f: V3(0, 0, -1) }); }
     if (act === 'count') { ravi.pose(ravi.withFace({ ...ravi.q, head: [28, 0, 0], look: [0, 14] }, face)); const p = ravi.bone('spine01').getWorldPosition(new THREE.Vector3()).add(V3(-0.02, 0.0, -0.3)); ravi.reach('R', p, { n: V3(0, 1, 0.3).normalize(), f: V3(0, 0, -1) }); ravi.reach('L', p.clone().add(V3(0.1, 0.04, 0)), { n: V3(-0.3, 0, 1).normalize(), f: V3(0, 1, 0) }); }
   };
   const raviCount = () => { const p = ravi.bone('spine01').getWorldPosition(new THREE.Vector3()).add(V3(Math.sin(0.35) * 0.3, -0.02, Math.cos(0.35) * 0.3)); ravi.reach('R', p, { n: V3(0, 1, 0), f: V3(0.3, 0, 1).normalize() }); ravi.reach('L', p.clone().add(V3(0.08, 0.05, 0)), { n: V3(-1, 0, 0), f: V3(0, 1, 0.3).normalize() }); };

@@ -37,7 +37,7 @@ export function buildShots(E, cam) {
     const tp = term.group.localToWorld(term.tapPos.clone());
     if (act === 'tap') { const lift = act === 'tap' ? 0.12 * (1 - eio(seg(t, tTap - 0.5, tTap))) + 0.1 * eio(seg(t, tTap + 0.6, tTap + 1.1)) : 0; ravi.reach('R', tp.clone().add(V3(0.02, lift, 0.05)), { n: V3(0, -1, 0.2).normalize(), f: V3(0, 0, -1) }); }
     else { const p = ravi.bone('spine01').getWorldPosition(new THREE.Vector3()).add(V3(-0.1, -0.22, -0.22)); ravi.reach('R', p, { n: V3(0, 1, 0.3).normalize(), f: V3(0.3, 0, -1).normalize() }); }
-    ravi.holdInPalm(cd.group, 'R', 0.006, 0.02);
+    ravi.holdInPalm(cd.group, 'R', 0.006, 0.02); cd.group.visible = act === 'tap';
   };
   const termScreen = (kind, t = 0) => term.draw((c, w, h) => { ui.bg(c, w, h, kind === 'ok' ? '#1E9E5A' : '#14171F'); if (kind === 'ok') ui.text(c, '✓', w / 2, h / 2, { size: 160, color: '#FFFFFF', weight: 900 }); else { ui.text(c, '250', w / 2, h * 0.4, { size: 80, color: '#FFFFFF', weight: 900 }); ui.text(c, kind === 'wait' ? '• • •' : 'TAP', w / 2, h * 0.75, { size: 44, color: '#9CC0FF' }); } });
   // ---------- data world timeline: the request hops house to house, the answer races back

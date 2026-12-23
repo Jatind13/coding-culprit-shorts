@@ -394,7 +394,7 @@ export class Person {
     const elbow = S.clone().addScaledVector(d, Math.cos(a) * l1).addScaledVector(pn, Math.sin(a) * l1);
     const setDir = (bone, restDir, dirW) => {
       const pq = bone.parent.getWorldQuaternion(new THREE.Quaternion());
-      const qw = new THREE.Quaternion().setFromUnitVectors(restDir, dirW.clone().normalize());
+      const qw = new THREE.Quaternion().setFromUnitVectors(restDir.clone().applyQuaternion(gq), dirW.clone().normalize()).multiply(gq);   // from the body's own rest frame, so a turned body doesn't twist the arm
       bone.quaternion.copy(pq.invert().multiply(qw)); bone.updateMatrixWorld(true);
     };
     setDir(ua, this.armRest[s], elbow.clone().sub(S));
